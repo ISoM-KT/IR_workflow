@@ -1,0 +1,195 @@
+units real
+boundary p p p
+
+atom_style full
+bond_style harmonic
+angle_style harmonic
+dihedral_style opls
+
+special_bonds lj/coul 0.0 0.0 0.5
+
+pair_style hybrid/overlay lj/cut/coul/long 12.0 12.0 coul/long/cs 12.0 thole 2.600 12.0 coul/tt 4 12.0
+pair_modify tail yes
+kspace_style pppm 1.0e-5
+
+read_data data-p.lmp extra/special/per/atom 3
+
+include pair-sc.lmp
+include pair-drude.lmp
+include pair-tt.lmp
+
+group ATOMS type 1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
+group MATOMS type 1 2 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 26 27 28 29 30 31 32 33 34 35 36 37 38 39 40 41 42 43 44 45 46 47 48 49 50 51
+group CORES type 1 4 5 6 7 8 18 19 20 21 22 23 24 31 32 33 34 44 46 50
+group DRUDES type 52 53 54 55 56 57 58 59 60 61 62 63 64 65 66 67 68 69 70 71
+
+group RESTATOMS  type 4:51
+group RESTDRUDES type 53:71
+group RESTALL    type 4:51 53:71
+
+group WATERATOMS type 1 2 3
+group WATERDRUDES type 52
+group WATERALL type 1 2 3 52
+
+neighbor 2.0 bin
+
+variable TK equal 300.0
+variable TDK equal 1.0
+variable PBAR equal 1.0
+
+# identify each atom type: [C]ore, [D]rude, [N]on-polarizable
+fix DRUDE all drude C N N C C C C C N N N N N N N N N C C C C C C C N N N N N N C C C C N N N N N N N N N C N C N N N C N D D D D D D D D D D D D D D D D D D D D
+
+comm_modify vel yes
+velocity ATOMS create ${TK} 11111         #Modify for each replica
+velocity DRUDES create ${TDK} 11111         #Modify for each replica
+
+delete_bonds WATERATOMS multi
+
+fix SHAKE ATOMS shake 0.0001 20 0 b 4 5 6 9 12 13 14 15 16 17 18 23 26 27 28 30 33
+
+compute TATOMw WATERATOMS temp/com
+compute TEMP all temp/drude
+
+fix DTDIR WATERALL drude/transform/direct
+fix RIGIDW WATERATOMS rigid/npt/small molecule temp ${TK} ${TK} 100 iso ${PBAR} ${PBAR} 500 dilate all
+fix_modify RIGIDW temp TATOMw press thermo_press
+fix NVTwD WATERDRUDES nvt temp ${TDK} ${TDK} 20
+fix DTINV WATERALL drude/transform/inverse
+
+fix TSTAT RESTALL tgnvt/drude temp ${TK} ${TK} 100 ${TDK} 20
+
+fix ICECUBE all momentum 1000 linear 1 1 1
+
+thermo_style custom step time cpu etotal ke pe ebond eangle evdwl ecoul elong &
+  f_TSTAT[1] f_TSTAT[2] f_TSTAT[3] temp press vol density c_TEMP[1] c_TEMP[2] 
+
+restart 50000 restart1.lmp restart2.lmp
+
+thermo 1000
+
+
+#NPT init--------------------------------------------------------------------
+timestep 1.0
+run 500000
+
+unfix DTDIR 
+unfix RIGIDW
+unfix NVTwD 
+unfix DTINV 
+unfix TSTAT 
+#NPT init--------------------------------------------------------------------
+
+
+
+#Annealing-----------------------------------------------------------------------------------
+variable TKann equal 600 
+
+# Define a loop variable 'i' with x iterations
+variable i loop 10
+print "Entering loop cycle number ${i}"
+# Label to mark the start of the loop
+label annealing_cycle_loop
+
+#WARM UP
+fix DTDIR WATERALL drude/transform/direct
+fix RIGIDW WATERATOMS rigid/npt/small molecule temp ${TK} ${TKann} 100 iso ${PBAR} ${PBAR} 500 dilate all
+fix_modify RIGIDW temp TATOMw press thermo_press
+fix NVTwD WATERDRUDES nvt temp ${TDK} ${TDK} 20
+fix DTINV WATERALL drude/transform/inverse
+
+fix TSTAT RESTALL tgnvt/drude temp ${TK} ${TKann} 100 ${TDK} 20
+
+run 50000
+
+unfix DTDIR 
+unfix RIGIDW
+unfix NVTwD 
+unfix DTINV 
+unfix TSTAT 
+
+#HIGH TEMP
+fix DTDIR WATERALL drude/transform/direct
+fix RIGIDW WATERATOMS rigid/npt/small molecule temp ${TKann} ${TKann} 100 iso ${PBAR} ${PBAR} 500 dilate all
+fix_modify RIGIDW temp TATOMw press thermo_press
+fix NVTwD WATERDRUDES nvt temp ${TDK} ${TDK} 20
+fix DTINV WATERALL drude/transform/inverse
+
+fix TSTAT RESTALL tgnvt/drude temp ${TKann} ${TKann} 100 ${TDK} 20
+
+run 100000
+
+unfix DTDIR 
+unfix RIGIDW
+unfix NVTwD 
+unfix DTINV 
+unfix TSTAT 
+
+#COOL DOWN
+fix DTDIR WATERALL drude/transform/direct
+fix RIGIDW WATERATOMS rigid/npt/small molecule temp ${TKann} ${TK} 100 iso ${PBAR} ${PBAR} 500 dilate all
+fix_modify RIGIDW temp TATOMw press thermo_press
+fix NVTwD WATERDRUDES nvt temp ${TDK} ${TDK} 20
+fix DTINV WATERALL drude/transform/inverse
+
+fix TSTAT RESTALL tgnvt/drude temp ${TKann} ${TK} 100 ${TDK} 20
+
+run 50000
+
+unfix DTDIR 
+unfix RIGIDW
+unfix NVTwD 
+unfix DTINV 
+unfix TSTAT 
+
+#Normal NPT
+fix DTDIR WATERALL drude/transform/direct
+fix RIGIDW WATERATOMS rigid/npt/small molecule temp ${TK} ${TK} 100 iso ${PBAR} ${PBAR} 500 dilate all
+fix_modify RIGIDW temp TATOMw press thermo_press
+fix NVTwD WATERDRUDES nvt temp ${TDK} ${TDK} 20
+fix DTINV WATERALL drude/transform/inverse
+
+fix TSTAT RESTALL tgnvt/drude temp ${TK} ${TK} 100 ${TDK} 20
+
+run 50000
+
+unfix DTDIR 
+unfix RIGIDW
+unfix NVTwD 
+unfix DTINV 
+unfix TSTAT 
+
+# Increment the loop variable
+next i
+# Jump back to the start of the loop
+jump SELF annealing_cycle_loop
+#Annealing-----------------------------------------------------------------------------------
+
+
+
+
+#Last Equilibration-----------------------------------------------------------------------------------
+fix DTDIR WATERALL drude/transform/direct
+fix RIGIDW WATERATOMS rigid/npt/small molecule temp ${TK} ${TK} 100 iso ${PBAR} ${PBAR} 500 dilate all
+fix_modify RIGIDW temp TATOMw press thermo_press
+fix NVTwD WATERDRUDES nvt temp ${TDK} ${TDK} 20
+fix DTINV WATERALL drude/transform/inverse
+
+fix TSTAT RESTALL tgnvt/drude temp ${TK} ${TK} 100 ${TDK} 20
+
+run 4000000
+
+write_data data-p.equilibrated.lmp
+#LastEquilibration-----------------------------------------------------------------------------------
+
+
+#Production-----------------------------------------------------------------------------------
+dump TRAJ_PROD MATOMS custom 100000 traj_10ns.lmp element xu yu zu q
+dump_modify TRAJ_PROD element O H M C C C C C H H H H H H H H H C C C C O O C H H H H H H N C C C H H H H H H H H H C H C H H H O H D D D D D D D D D D D D D D D D D D D D sort id
+
+run 1000000
+
+write_data data-p.10ns_production.lmp
+#Production-----------------------------------------------------------------------------------
+
+

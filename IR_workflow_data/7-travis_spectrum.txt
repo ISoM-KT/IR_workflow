@@ -1,0 +1,64 @@
+! TRAVIS input file
+! Use the advanced mode until the analysis selection menu (y/n)? [no]
+
+! Use these values (y) or enter different values (n)? [yes]
+
+! Update cell geometry in every time step (i.e., NPT ensemble) (y) or use fixed cell (n)? [yes]
+
+! Create images of the structural formulas (y/n)? [no]
+
+! Accept these molecules (y) or change something (n)? [yes]
+
+! Which functions to compute (comma separated)?
+spec
+! Use the advanced mode for the main part (y/n)? [no]
+
+! Use two-pass mode (y/n)? [yes]
+
+! Is this a gathering run (y) or the analyzing run (n)? [no]
+
+! Are the frames in a non-uniform pattern in blocks of three (y/n)? [no]
+
+! Enter the physical time distance between successive trajectory frames in fs: [0.5]
+4.0
+! In which trajectory frame to start processing the trajectory? [1]
+
+! How many trajectory frames to read (from this position on)? [all]
+
+! Use every n-th read trajectory frame for the analysis: [1]
+
+! Spectra to compute for this observation (comma separated):
+IR
+! Observe molecules of type C10H15O2 for this spectrum (y/n)? [yes]
+
+! Which molecules of type C10H15O2 to observe (e.g. 1,5-7)? [all]
+
+! Observe molecules of type C5H14NO for this spectrum (y/n)? [yes]
+
+! Which molecules of type C5H14NO to observe (e.g. 1,5-7)? [all]
+
+! Observe molecules of type H2O for this spectrum (y/n)? [yes]
+
+! Which molecules of type H2O to observe (e.g. 1,5-7)? [all]
+
+! Enter the correlation depth of the correlation functions (in trajectory frames): [512]
+500
+! Calculate spectrum up to which wave number (cm^-1)? [3752.60 cm^-1]
+4000
+! Correct frequency shift of the Verlet integrator (y/n)? [no]
+
+! Correct spectrum for a certain simulation temperature (y/n)? [yes]
+
+! Enter the simulation temperature (K): [350.0]
+300.0
+! Add another observation (y/n)? [no]
+
+! Enter core charge for atom type C: [4.0]
+
+! Enter core charge for atom type H: [1.0]
+
+! Enter core charge for atom type N: [5.0]
+
+! Enter core charge for atom type O: [6.0]
+
+

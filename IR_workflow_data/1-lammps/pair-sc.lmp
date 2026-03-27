@@ -1,0 +1,1329 @@
+pair_coeff    1    1 lj/cut/coul/long     0.210939     3.183950  # OW OW
+pair_coeff    1    2 lj/cut/coul/long     0.000000     0.000000  # OW HW
+pair_coeff    1    3 lj/cut/coul/long     0.000000     0.000000  # OW M
+pair_coeff    1    1 lj/cut/coul/long     0.210939     3.132300  # OW OW *
+pair_coeff    1    2 lj/cut/coul/long     0.000000     0.000000  # OW HW *
+pair_coeff    1    3 lj/cut/coul/long     0.000000     0.000000  # OW M *
+pair_coeff    1    4 lj/cut/coul/long     0.096298     3.286123  # OW CGE1 ~ *
+pair_coeff    1    5 lj/cut/coul/long     0.103336     3.309512  # OW CGE2 ~ *
+pair_coeff    1    6 lj/cut/coul/long     0.103336     3.309512  # OW CGE3 ~ *
+pair_coeff    1    7 lj/cut/coul/long     0.096298     3.286123  # OW CGE4 ~ *
+pair_coeff    1    8 lj/cut/coul/long     0.096298     3.286123  # OW CGE10 ~ *
+pair_coeff    1    9 lj/cut/coul/long     0.064925     2.777280  # OW HGE1 ~ *
+pair_coeff    1   10 lj/cut/coul/long     0.064925     2.777280  # OW HGE2 ~ *
+pair_coeff    1   11 lj/cut/coul/long     0.064925     2.777280  # OW HGE3 ~ *
+pair_coeff    1   12 lj/cut/coul/long     0.064925     2.732483  # OW HGE4 ~ *
+pair_coeff    1   13 lj/cut/coul/long     0.064925     2.777280  # OW HGE5 ~ *
+pair_coeff    1   14 lj/cut/coul/long     0.064925     2.777280  # OW HGE6 ~ *
+pair_coeff    1   15 lj/cut/coul/long     0.064925     2.777280  # OW HGE13 ~ *
+pair_coeff    1   16 lj/cut/coul/long     0.064925     2.777280  # OW HGE14 ~ *
+pair_coeff    1   17 lj/cut/coul/long     0.064925     2.777280  # OW HGE15 ~ *
+pair_coeff    1   18 lj/cut/coul/long     0.096298     3.286123  # OW CGE5 ~ *
+pair_coeff    1   19 lj/cut/coul/long     0.103336     3.309512  # OW CGE6 ~ *
+pair_coeff    1   20 lj/cut/coul/long     0.103336     3.309512  # OW CGE7 ~ *
+pair_coeff    1   21 lj/cut/coul/long     0.121463     3.401460  # OW CGE8 ~ *
+pair_coeff    1   22 lj/cut/coul/long     0.171774     3.150000  # OW OGE1 ~ *
+pair_coeff    1   23 lj/cut/coul/long     0.171774     3.150000  # OW OGE2 ~ *
+pair_coeff    1   24 lj/cut/coul/long     0.096298     3.286123  # OW CGE9 ~ *
+pair_coeff    1   25 lj/cut/coul/long     0.064925     2.777280  # OW HGE7 ~ *
+pair_coeff    1   26 lj/cut/coul/long     0.064925     2.777280  # OW HGE8 ~ *
+pair_coeff    1   27 lj/cut/coul/long     0.064925     2.777280  # OW HGE9 ~ *
+pair_coeff    1   28 lj/cut/coul/long     0.064925     2.777280  # OW HGE10 ~ *
+pair_coeff    1   29 lj/cut/coul/long     0.064925     2.777280  # OW HGE11 ~ *
+pair_coeff    1   30 lj/cut/coul/long     0.064925     2.777280  # OW HGE12 ~ *
+pair_coeff    1   31 lj/cut/coul/long     0.154552     3.166587  # OW NCOL1 ~ *
+pair_coeff    1   32 lj/cut/coul/long     0.096298     3.286123  # OW CCOL1 ~ *
+pair_coeff    1   33 lj/cut/coul/long     0.096298     3.286123  # OW CCOL2 ~ *
+pair_coeff    1   34 lj/cut/coul/long     0.096298     3.286123  # OW CCOL3 ~ *
+pair_coeff    1   35 lj/cut/coul/long     0.064925     2.777280  # OW HCOL1 ~ *
+pair_coeff    1   36 lj/cut/coul/long     0.064925     2.777280  # OW HCOL2 ~ *
+pair_coeff    1   37 lj/cut/coul/long     0.064925     2.777280  # OW HCOL3 ~ *
+pair_coeff    1   38 lj/cut/coul/long     0.064925     2.777280  # OW HCOL4 ~ *
+pair_coeff    1   39 lj/cut/coul/long     0.064925     2.777280  # OW HCOL5 ~ *
+pair_coeff    1   40 lj/cut/coul/long     0.064925     2.777280  # OW HCOL6 ~ *
+pair_coeff    1   41 lj/cut/coul/long     0.064925     2.777280  # OW HCOL7 ~ *
+pair_coeff    1   42 lj/cut/coul/long     0.064925     2.777280  # OW HCOL8 ~ *
+pair_coeff    1   43 lj/cut/coul/long     0.064925     2.777280  # OW HCOL9 ~ *
+pair_coeff    1   44 lj/cut/coul/long     0.096298     3.286123  # OW CCOL4 ~ *
+pair_coeff    1   45 lj/cut/coul/long     0.064925     2.777280  # OW HCOL10 ~ *
+pair_coeff    1   46 lj/cut/coul/long     0.096298     3.286123  # OW CCOL5 ~ *
+pair_coeff    1   47 lj/cut/coul/long     0.064925     2.777280  # OW HCOL11 ~ *
+pair_coeff    1   48 lj/cut/coul/long     0.064925     2.777280  # OW HCOL12 ~ *
+pair_coeff    1   49 lj/cut/coul/long     0.064925     2.777280  # OW HCOL13 ~ *
+pair_coeff    1   50 lj/cut/coul/long     0.154552     3.050000  # OW OCOL1 ~ *
+pair_coeff    1   51 lj/cut/coul/long     0.000000     0.000000  # OW HCOL14 ~ *
+pair_coeff    2    2 lj/cut/coul/long     0.000000     0.000000  # HW HW *
+pair_coeff    2    3 lj/cut/coul/long     0.000000     0.000000  # HW M *
+pair_coeff    2    4 lj/cut/coul/long     0.000000     0.000000  # HW CGE1 ~ *
+pair_coeff    2    5 lj/cut/coul/long     0.000000     0.000000  # HW CGE2 ~ *
+pair_coeff    2    6 lj/cut/coul/long     0.000000     0.000000  # HW CGE3 ~ *
+pair_coeff    2    7 lj/cut/coul/long     0.000000     0.000000  # HW CGE4 ~ *
+pair_coeff    2    8 lj/cut/coul/long     0.000000     0.000000  # HW CGE10 ~ *
+pair_coeff    2    9 lj/cut/coul/long     0.000000     0.000000  # HW HGE1 ~ *
+pair_coeff    2   10 lj/cut/coul/long     0.000000     0.000000  # HW HGE2 ~ *
+pair_coeff    2   11 lj/cut/coul/long     0.000000     0.000000  # HW HGE3 ~ *
+pair_coeff    2   12 lj/cut/coul/long     0.000000     0.000000  # HW HGE4 ~ *
+pair_coeff    2   13 lj/cut/coul/long     0.000000     0.000000  # HW HGE5 ~ *
+pair_coeff    2   14 lj/cut/coul/long     0.000000     0.000000  # HW HGE6 ~ *
+pair_coeff    2   15 lj/cut/coul/long     0.000000     0.000000  # HW HGE13 ~ *
+pair_coeff    2   16 lj/cut/coul/long     0.000000     0.000000  # HW HGE14 ~ *
+pair_coeff    2   17 lj/cut/coul/long     0.000000     0.000000  # HW HGE15 ~ *
+pair_coeff    2   18 lj/cut/coul/long     0.000000     0.000000  # HW CGE5 ~ *
+pair_coeff    2   19 lj/cut/coul/long     0.000000     0.000000  # HW CGE6 ~ *
+pair_coeff    2   20 lj/cut/coul/long     0.000000     0.000000  # HW CGE7 ~ *
+pair_coeff    2   21 lj/cut/coul/long     0.000000     0.000000  # HW CGE8 ~ *
+pair_coeff    2   22 lj/cut/coul/long     0.000000     0.000000  # HW OGE1 ~ *
+pair_coeff    2   23 lj/cut/coul/long     0.000000     0.000000  # HW OGE2 ~ *
+pair_coeff    2   24 lj/cut/coul/long     0.000000     0.000000  # HW CGE9 ~ *
+pair_coeff    2   25 lj/cut/coul/long     0.000000     0.000000  # HW HGE7 ~ *
+pair_coeff    2   26 lj/cut/coul/long     0.000000     0.000000  # HW HGE8 ~ *
+pair_coeff    2   27 lj/cut/coul/long     0.000000     0.000000  # HW HGE9 ~ *
+pair_coeff    2   28 lj/cut/coul/long     0.000000     0.000000  # HW HGE10 ~ *
+pair_coeff    2   29 lj/cut/coul/long     0.000000     0.000000  # HW HGE11 ~ *
+pair_coeff    2   30 lj/cut/coul/long     0.000000     0.000000  # HW HGE12 ~ *
+pair_coeff    2   31 lj/cut/coul/long     0.000000     0.000000  # HW NCOL1 ~ *
+pair_coeff    2   32 lj/cut/coul/long     0.000000     0.000000  # HW CCOL1 ~ *
+pair_coeff    2   33 lj/cut/coul/long     0.000000     0.000000  # HW CCOL2 ~ *
+pair_coeff    2   34 lj/cut/coul/long     0.000000     0.000000  # HW CCOL3 ~ *
+pair_coeff    2   35 lj/cut/coul/long     0.000000     0.000000  # HW HCOL1 ~ *
+pair_coeff    2   36 lj/cut/coul/long     0.000000     0.000000  # HW HCOL2 ~ *
+pair_coeff    2   37 lj/cut/coul/long     0.000000     0.000000  # HW HCOL3 ~ *
+pair_coeff    2   38 lj/cut/coul/long     0.000000     0.000000  # HW HCOL4 ~ *
+pair_coeff    2   39 lj/cut/coul/long     0.000000     0.000000  # HW HCOL5 ~ *
+pair_coeff    2   40 lj/cut/coul/long     0.000000     0.000000  # HW HCOL6 ~ *
+pair_coeff    2   41 lj/cut/coul/long     0.000000     0.000000  # HW HCOL7 ~ *
+pair_coeff    2   42 lj/cut/coul/long     0.000000     0.000000  # HW HCOL8 ~ *
+pair_coeff    2   43 lj/cut/coul/long     0.000000     0.000000  # HW HCOL9 ~ *
+pair_coeff    2   44 lj/cut/coul/long     0.000000     0.000000  # HW CCOL4 ~ *
+pair_coeff    2   45 lj/cut/coul/long     0.000000     0.000000  # HW HCOL10 ~ *
+pair_coeff    2   46 lj/cut/coul/long     0.000000     0.000000  # HW CCOL5 ~ *
+pair_coeff    2   47 lj/cut/coul/long     0.000000     0.000000  # HW HCOL11 ~ *
+pair_coeff    2   48 lj/cut/coul/long     0.000000     0.000000  # HW HCOL12 ~ *
+pair_coeff    2   49 lj/cut/coul/long     0.000000     0.000000  # HW HCOL13 ~ *
+pair_coeff    2   50 lj/cut/coul/long     0.000000     0.000000  # HW OCOL1 ~ *
+pair_coeff    2   51 lj/cut/coul/long     0.000000     0.000000  # HW HCOL14 ~ *
+pair_coeff    3    3 lj/cut/coul/long     0.000000     0.000000  # M M *
+pair_coeff    3    4 lj/cut/coul/long     0.000000     0.000000  # M CGE1 ~ *
+pair_coeff    3    5 lj/cut/coul/long     0.000000     0.000000  # M CGE2 ~ *
+pair_coeff    3    6 lj/cut/coul/long     0.000000     0.000000  # M CGE3 ~ *
+pair_coeff    3    7 lj/cut/coul/long     0.000000     0.000000  # M CGE4 ~ *
+pair_coeff    3    8 lj/cut/coul/long     0.000000     0.000000  # M CGE10 ~ *
+pair_coeff    3    9 lj/cut/coul/long     0.000000     0.000000  # M HGE1 ~ *
+pair_coeff    3   10 lj/cut/coul/long     0.000000     0.000000  # M HGE2 ~ *
+pair_coeff    3   11 lj/cut/coul/long     0.000000     0.000000  # M HGE3 ~ *
+pair_coeff    3   12 lj/cut/coul/long     0.000000     0.000000  # M HGE4 ~ *
+pair_coeff    3   13 lj/cut/coul/long     0.000000     0.000000  # M HGE5 ~ *
+pair_coeff    3   14 lj/cut/coul/long     0.000000     0.000000  # M HGE6 ~ *
+pair_coeff    3   15 lj/cut/coul/long     0.000000     0.000000  # M HGE13 ~ *
+pair_coeff    3   16 lj/cut/coul/long     0.000000     0.000000  # M HGE14 ~ *
+pair_coeff    3   17 lj/cut/coul/long     0.000000     0.000000  # M HGE15 ~ *
+pair_coeff    3   18 lj/cut/coul/long     0.000000     0.000000  # M CGE5 ~ *
+pair_coeff    3   19 lj/cut/coul/long     0.000000     0.000000  # M CGE6 ~ *
+pair_coeff    3   20 lj/cut/coul/long     0.000000     0.000000  # M CGE7 ~ *
+pair_coeff    3   21 lj/cut/coul/long     0.000000     0.000000  # M CGE8 ~ *
+pair_coeff    3   22 lj/cut/coul/long     0.000000     0.000000  # M OGE1 ~ *
+pair_coeff    3   23 lj/cut/coul/long     0.000000     0.000000  # M OGE2 ~ *
+pair_coeff    3   24 lj/cut/coul/long     0.000000     0.000000  # M CGE9 ~ *
+pair_coeff    3   25 lj/cut/coul/long     0.000000     0.000000  # M HGE7 ~ *
+pair_coeff    3   26 lj/cut/coul/long     0.000000     0.000000  # M HGE8 ~ *
+pair_coeff    3   27 lj/cut/coul/long     0.000000     0.000000  # M HGE9 ~ *
+pair_coeff    3   28 lj/cut/coul/long     0.000000     0.000000  # M HGE10 ~ *
+pair_coeff    3   29 lj/cut/coul/long     0.000000     0.000000  # M HGE11 ~ *
+pair_coeff    3   30 lj/cut/coul/long     0.000000     0.000000  # M HGE12 ~ *
+pair_coeff    3   31 lj/cut/coul/long     0.000000     0.000000  # M NCOL1 ~ *
+pair_coeff    3   32 lj/cut/coul/long     0.000000     0.000000  # M CCOL1 ~ *
+pair_coeff    3   33 lj/cut/coul/long     0.000000     0.000000  # M CCOL2 ~ *
+pair_coeff    3   34 lj/cut/coul/long     0.000000     0.000000  # M CCOL3 ~ *
+pair_coeff    3   35 lj/cut/coul/long     0.000000     0.000000  # M HCOL1 ~ *
+pair_coeff    3   36 lj/cut/coul/long     0.000000     0.000000  # M HCOL2 ~ *
+pair_coeff    3   37 lj/cut/coul/long     0.000000     0.000000  # M HCOL3 ~ *
+pair_coeff    3   38 lj/cut/coul/long     0.000000     0.000000  # M HCOL4 ~ *
+pair_coeff    3   39 lj/cut/coul/long     0.000000     0.000000  # M HCOL5 ~ *
+pair_coeff    3   40 lj/cut/coul/long     0.000000     0.000000  # M HCOL6 ~ *
+pair_coeff    3   41 lj/cut/coul/long     0.000000     0.000000  # M HCOL7 ~ *
+pair_coeff    3   42 lj/cut/coul/long     0.000000     0.000000  # M HCOL8 ~ *
+pair_coeff    3   43 lj/cut/coul/long     0.000000     0.000000  # M HCOL9 ~ *
+pair_coeff    3   44 lj/cut/coul/long     0.000000     0.000000  # M CCOL4 ~ *
+pair_coeff    3   45 lj/cut/coul/long     0.000000     0.000000  # M HCOL10 ~ *
+pair_coeff    3   46 lj/cut/coul/long     0.000000     0.000000  # M CCOL5 ~ *
+pair_coeff    3   47 lj/cut/coul/long     0.000000     0.000000  # M HCOL11 ~ *
+pair_coeff    3   48 lj/cut/coul/long     0.000000     0.000000  # M HCOL12 ~ *
+pair_coeff    3   49 lj/cut/coul/long     0.000000     0.000000  # M HCOL13 ~ *
+pair_coeff    3   50 lj/cut/coul/long     0.000000     0.000000  # M OCOL1 ~ *
+pair_coeff    3   51 lj/cut/coul/long     0.000000     0.000000  # M HCOL14 ~ *
+pair_coeff    4    4 lj/cut/coul/long     0.065928     3.447500  # CGE1 CGE1 ~ *
+pair_coeff    4    5 lj/cut/coul/long     0.070747     3.472037  # CGE1 CGE2 ~ *
+pair_coeff    4    6 lj/cut/coul/long     0.070747     3.472037  # CGE1 CGE3 ~ *
+pair_coeff    4    7 lj/cut/coul/long     0.065928     3.447500  # CGE1 CGE4 ~ *
+pair_coeff    4    8 lj/cut/coul/long     0.065928     3.447500  # CGE1 CGE10 ~ *
+pair_coeff    4    9 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE1 ~ *
+pair_coeff    4   10 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE2 ~ *
+pair_coeff    4   11 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE3 ~ *
+pair_coeff    4   12 lj/cut/coul/long     0.044449     2.866671  # CGE1 HGE4 ~ *
+pair_coeff    4   13 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE5 ~ *
+pair_coeff    4   14 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE6 ~ *
+pair_coeff    4   15 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE13 ~ *
+pair_coeff    4   16 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE14 ~ *
+pair_coeff    4   17 lj/cut/coul/long     0.044449     2.913669  # CGE1 HGE15 ~ *
+pair_coeff    4   18 lj/cut/coul/long     0.027852     3.447500  # CGE1 CGE5 ~ *
+pair_coeff    4   19 lj/cut/coul/long     0.029888     3.472037  # CGE1 CGE6 ~ *
+pair_coeff    4   20 lj/cut/coul/long     0.029888     3.472037  # CGE1 CGE7 ~ *
+pair_coeff    4   21 lj/cut/coul/long     0.035130     3.568501  # CGE1 CGE8 ~ *
+pair_coeff    4   22 lj/cut/coul/long     0.049682     3.170415  # CGE1 OGE1 ~ *
+pair_coeff    4   23 lj/cut/coul/long     0.049682     3.170415  # CGE1 OGE2 ~ *
+pair_coeff    4   24 lj/cut/coul/long     0.027852     3.447500  # CGE1 CGE9 ~ *
+pair_coeff    4   25 lj/cut/coul/long     0.018778     2.913669  # CGE1 HGE7 ~ *
+pair_coeff    4   26 lj/cut/coul/long     0.018778     2.913669  # CGE1 HGE8 ~ *
+pair_coeff    4   27 lj/cut/coul/long     0.018778     2.913669  # CGE1 HGE9 ~ *
+pair_coeff    4   28 lj/cut/coul/long     0.018778     2.913669  # CGE1 HGE10 ~ *
+pair_coeff    4   29 lj/cut/coul/long     0.018778     2.913669  # CGE1 HGE11 ~ *
+pair_coeff    4   30 lj/cut/coul/long     0.018778     2.913669  # CGE1 HGE12 ~ *
+pair_coeff    4   31 lj/cut/coul/long     0.060845     3.322094  # CGE1 NCOL1 ~ *
+pair_coeff    4   32 lj/cut/coul/long     0.037911     3.447500  # CGE1 CCOL1 ~ *
+pair_coeff    4   33 lj/cut/coul/long     0.037911     3.447500  # CGE1 CCOL2 ~ *
+pair_coeff    4   34 lj/cut/coul/long     0.037911     3.447500  # CGE1 CCOL3 ~ *
+pair_coeff    4   35 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL1 ~ *
+pair_coeff    4   36 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL2 ~ *
+pair_coeff    4   37 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL3 ~ *
+pair_coeff    4   38 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL4 ~ *
+pair_coeff    4   39 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL5 ~ *
+pair_coeff    4   40 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL6 ~ *
+pair_coeff    4   41 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL7 ~ *
+pair_coeff    4   42 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL8 ~ *
+pair_coeff    4   43 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL9 ~ *
+pair_coeff    4   44 lj/cut/coul/long     0.037911     3.447500  # CGE1 CCOL4 ~ *
+pair_coeff    4   45 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL10 ~ *
+pair_coeff    4   46 lj/cut/coul/long     0.037911     3.447500  # CGE1 CCOL5 ~ *
+pair_coeff    4   47 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL11 ~ *
+pair_coeff    4   48 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL12 ~ *
+pair_coeff    4   49 lj/cut/coul/long     0.025560     2.913669  # CGE1 HCOL13 ~ *
+pair_coeff    4   50 lj/cut/coul/long     0.060845     3.254974  # CGE1 OCOL1 ~ *
+pair_coeff    4   51 lj/cut/coul/long     0.000000     0.000000  # CGE1 HCOL14 ~ *
+pair_coeff    5    5 lj/cut/coul/long     0.075917     3.496750  # CGE2 CGE2 ~ *
+pair_coeff    5    6 lj/cut/coul/long     0.075917     3.496750  # CGE2 CGE3 ~ *
+pair_coeff    5    7 lj/cut/coul/long     0.070747     3.472037  # CGE2 CGE4 ~ *
+pair_coeff    5    8 lj/cut/coul/long     0.070747     3.472037  # CGE2 CGE10 ~ *
+pair_coeff    5    9 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE1 ~ *
+pair_coeff    5   10 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE2 ~ *
+pair_coeff    5   11 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE3 ~ *
+pair_coeff    5   12 lj/cut/coul/long     0.047697     2.887075  # CGE2 HGE4 ~ *
+pair_coeff    5   13 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE5 ~ *
+pair_coeff    5   14 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE6 ~ *
+pair_coeff    5   15 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE13 ~ *
+pair_coeff    5   16 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE14 ~ *
+pair_coeff    5   17 lj/cut/coul/long     0.047697     2.934408  # CGE2 HGE15 ~ *
+pair_coeff    5   18 lj/cut/coul/long     0.029888     3.472037  # CGE2 CGE5 ~ *
+pair_coeff    5   19 lj/cut/coul/long     0.032072     3.496750  # CGE2 CGE6 ~ *
+pair_coeff    5   20 lj/cut/coul/long     0.032072     3.496750  # CGE2 CGE7 ~ *
+pair_coeff    5   21 lj/cut/coul/long     0.037698     3.593901  # CGE2 CGE8 ~ *
+pair_coeff    5   22 lj/cut/coul/long     0.053313     3.192981  # CGE2 OGE1 ~ *
+pair_coeff    5   23 lj/cut/coul/long     0.053313     3.192981  # CGE2 OGE2 ~ *
+pair_coeff    5   24 lj/cut/coul/long     0.029888     3.472037  # CGE2 CGE9 ~ *
+pair_coeff    5   25 lj/cut/coul/long     0.020150     2.934408  # CGE2 HGE7 ~ *
+pair_coeff    5   26 lj/cut/coul/long     0.020150     2.934408  # CGE2 HGE8 ~ *
+pair_coeff    5   27 lj/cut/coul/long     0.020150     2.934408  # CGE2 HGE9 ~ *
+pair_coeff    5   28 lj/cut/coul/long     0.020150     2.934408  # CGE2 HGE10 ~ *
+pair_coeff    5   29 lj/cut/coul/long     0.020150     2.934408  # CGE2 HGE11 ~ *
+pair_coeff    5   30 lj/cut/coul/long     0.020150     2.934408  # CGE2 HGE12 ~ *
+pair_coeff    5   31 lj/cut/coul/long     0.065291     3.345740  # CGE2 NCOL1 ~ *
+pair_coeff    5   32 lj/cut/coul/long     0.040682     3.472037  # CGE2 CCOL1 ~ *
+pair_coeff    5   33 lj/cut/coul/long     0.040682     3.472037  # CGE2 CCOL2 ~ *
+pair_coeff    5   34 lj/cut/coul/long     0.040682     3.472037  # CGE2 CCOL3 ~ *
+pair_coeff    5   35 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL1 ~ *
+pair_coeff    5   36 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL2 ~ *
+pair_coeff    5   37 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL3 ~ *
+pair_coeff    5   38 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL4 ~ *
+pair_coeff    5   39 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL5 ~ *
+pair_coeff    5   40 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL6 ~ *
+pair_coeff    5   41 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL7 ~ *
+pair_coeff    5   42 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL8 ~ *
+pair_coeff    5   43 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL9 ~ *
+pair_coeff    5   44 lj/cut/coul/long     0.040682     3.472037  # CGE2 CCOL4 ~ *
+pair_coeff    5   45 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL10 ~ *
+pair_coeff    5   46 lj/cut/coul/long     0.040682     3.472037  # CGE2 CCOL5 ~ *
+pair_coeff    5   47 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL11 ~ *
+pair_coeff    5   48 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL12 ~ *
+pair_coeff    5   49 lj/cut/coul/long     0.027428     2.934408  # CGE2 HCOL13 ~ *
+pair_coeff    5   50 lj/cut/coul/long     0.065291     3.278141  # CGE2 OCOL1 ~ *
+pair_coeff    5   51 lj/cut/coul/long     0.000000     0.000000  # CGE2 HCOL14 ~ *
+pair_coeff    6    6 lj/cut/coul/long     0.075917     3.496750  # CGE3 CGE3 ~ *
+pair_coeff    6    7 lj/cut/coul/long     0.070747     3.472037  # CGE3 CGE4 ~ *
+pair_coeff    6    8 lj/cut/coul/long     0.070747     3.472037  # CGE3 CGE10 ~ *
+pair_coeff    6    9 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE1 ~ *
+pair_coeff    6   10 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE2 ~ *
+pair_coeff    6   11 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE3 ~ *
+pair_coeff    6   12 lj/cut/coul/long     0.047697     2.887075  # CGE3 HGE4 ~ *
+pair_coeff    6   13 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE5 ~ *
+pair_coeff    6   14 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE6 ~ *
+pair_coeff    6   15 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE13 ~ *
+pair_coeff    6   16 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE14 ~ *
+pair_coeff    6   17 lj/cut/coul/long     0.047697     2.934408  # CGE3 HGE15 ~ *
+pair_coeff    6   18 lj/cut/coul/long     0.029888     3.472037  # CGE3 CGE5 ~ *
+pair_coeff    6   19 lj/cut/coul/long     0.032072     3.496750  # CGE3 CGE6 ~ *
+pair_coeff    6   20 lj/cut/coul/long     0.032072     3.496750  # CGE3 CGE7 ~ *
+pair_coeff    6   21 lj/cut/coul/long     0.037698     3.593901  # CGE3 CGE8 ~ *
+pair_coeff    6   22 lj/cut/coul/long     0.053313     3.192981  # CGE3 OGE1 ~ *
+pair_coeff    6   23 lj/cut/coul/long     0.053313     3.192981  # CGE3 OGE2 ~ *
+pair_coeff    6   24 lj/cut/coul/long     0.029888     3.472037  # CGE3 CGE9 ~ *
+pair_coeff    6   25 lj/cut/coul/long     0.020150     2.934408  # CGE3 HGE7 ~ *
+pair_coeff    6   26 lj/cut/coul/long     0.020150     2.934408  # CGE3 HGE8 ~ *
+pair_coeff    6   27 lj/cut/coul/long     0.020150     2.934408  # CGE3 HGE9 ~ *
+pair_coeff    6   28 lj/cut/coul/long     0.020150     2.934408  # CGE3 HGE10 ~ *
+pair_coeff    6   29 lj/cut/coul/long     0.020150     2.934408  # CGE3 HGE11 ~ *
+pair_coeff    6   30 lj/cut/coul/long     0.020150     2.934408  # CGE3 HGE12 ~ *
+pair_coeff    6   31 lj/cut/coul/long     0.065291     3.345740  # CGE3 NCOL1 ~ *
+pair_coeff    6   32 lj/cut/coul/long     0.040682     3.472037  # CGE3 CCOL1 ~ *
+pair_coeff    6   33 lj/cut/coul/long     0.040682     3.472037  # CGE3 CCOL2 ~ *
+pair_coeff    6   34 lj/cut/coul/long     0.040682     3.472037  # CGE3 CCOL3 ~ *
+pair_coeff    6   35 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL1 ~ *
+pair_coeff    6   36 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL2 ~ *
+pair_coeff    6   37 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL3 ~ *
+pair_coeff    6   38 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL4 ~ *
+pair_coeff    6   39 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL5 ~ *
+pair_coeff    6   40 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL6 ~ *
+pair_coeff    6   41 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL7 ~ *
+pair_coeff    6   42 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL8 ~ *
+pair_coeff    6   43 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL9 ~ *
+pair_coeff    6   44 lj/cut/coul/long     0.040682     3.472037  # CGE3 CCOL4 ~ *
+pair_coeff    6   45 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL10 ~ *
+pair_coeff    6   46 lj/cut/coul/long     0.040682     3.472037  # CGE3 CCOL5 ~ *
+pair_coeff    6   47 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL11 ~ *
+pair_coeff    6   48 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL12 ~ *
+pair_coeff    6   49 lj/cut/coul/long     0.027428     2.934408  # CGE3 HCOL13 ~ *
+pair_coeff    6   50 lj/cut/coul/long     0.065291     3.278141  # CGE3 OCOL1 ~ *
+pair_coeff    6   51 lj/cut/coul/long     0.000000     0.000000  # CGE3 HCOL14 ~ *
+pair_coeff    7    7 lj/cut/coul/long     0.065928     3.447500  # CGE4 CGE4 ~ *
+pair_coeff    7    8 lj/cut/coul/long     0.065928     3.447500  # CGE4 CGE10 ~ *
+pair_coeff    7    9 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE1 ~ *
+pair_coeff    7   10 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE2 ~ *
+pair_coeff    7   11 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE3 ~ *
+pair_coeff    7   12 lj/cut/coul/long     0.044449     2.866671  # CGE4 HGE4 ~ *
+pair_coeff    7   13 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE5 ~ *
+pair_coeff    7   14 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE6 ~ *
+pair_coeff    7   15 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE13 ~ *
+pair_coeff    7   16 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE14 ~ *
+pair_coeff    7   17 lj/cut/coul/long     0.044449     2.913669  # CGE4 HGE15 ~ *
+pair_coeff    7   18 lj/cut/coul/long     0.027852     3.447500  # CGE4 CGE5 ~ *
+pair_coeff    7   19 lj/cut/coul/long     0.029888     3.472037  # CGE4 CGE6 ~ *
+pair_coeff    7   20 lj/cut/coul/long     0.029888     3.472037  # CGE4 CGE7 ~ *
+pair_coeff    7   21 lj/cut/coul/long     0.035130     3.568501  # CGE4 CGE8 ~ *
+pair_coeff    7   22 lj/cut/coul/long     0.049682     3.170415  # CGE4 OGE1 ~ *
+pair_coeff    7   23 lj/cut/coul/long     0.049682     3.170415  # CGE4 OGE2 ~ *
+pair_coeff    7   24 lj/cut/coul/long     0.027852     3.447500  # CGE4 CGE9 ~ *
+pair_coeff    7   25 lj/cut/coul/long     0.018778     2.913669  # CGE4 HGE7 ~ *
+pair_coeff    7   26 lj/cut/coul/long     0.018778     2.913669  # CGE4 HGE8 ~ *
+pair_coeff    7   27 lj/cut/coul/long     0.018778     2.913669  # CGE4 HGE9 ~ *
+pair_coeff    7   28 lj/cut/coul/long     0.018778     2.913669  # CGE4 HGE10 ~ *
+pair_coeff    7   29 lj/cut/coul/long     0.018778     2.913669  # CGE4 HGE11 ~ *
+pair_coeff    7   30 lj/cut/coul/long     0.018778     2.913669  # CGE4 HGE12 ~ *
+pair_coeff    7   31 lj/cut/coul/long     0.060845     3.322094  # CGE4 NCOL1 ~ *
+pair_coeff    7   32 lj/cut/coul/long     0.037911     3.447500  # CGE4 CCOL1 ~ *
+pair_coeff    7   33 lj/cut/coul/long     0.037911     3.447500  # CGE4 CCOL2 ~ *
+pair_coeff    7   34 lj/cut/coul/long     0.037911     3.447500  # CGE4 CCOL3 ~ *
+pair_coeff    7   35 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL1 ~ *
+pair_coeff    7   36 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL2 ~ *
+pair_coeff    7   37 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL3 ~ *
+pair_coeff    7   38 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL4 ~ *
+pair_coeff    7   39 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL5 ~ *
+pair_coeff    7   40 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL6 ~ *
+pair_coeff    7   41 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL7 ~ *
+pair_coeff    7   42 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL8 ~ *
+pair_coeff    7   43 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL9 ~ *
+pair_coeff    7   44 lj/cut/coul/long     0.037911     3.447500  # CGE4 CCOL4 ~ *
+pair_coeff    7   45 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL10 ~ *
+pair_coeff    7   46 lj/cut/coul/long     0.037911     3.447500  # CGE4 CCOL5 ~ *
+pair_coeff    7   47 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL11 ~ *
+pair_coeff    7   48 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL12 ~ *
+pair_coeff    7   49 lj/cut/coul/long     0.025560     2.913669  # CGE4 HCOL13 ~ *
+pair_coeff    7   50 lj/cut/coul/long     0.060845     3.254974  # CGE4 OCOL1 ~ *
+pair_coeff    7   51 lj/cut/coul/long     0.000000     0.000000  # CGE4 HCOL14 ~ *
+pair_coeff    8    8 lj/cut/coul/long     0.065928     3.447500  # CGE10 CGE10 ~ *
+pair_coeff    8    9 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE1 ~ *
+pair_coeff    8   10 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE2 ~ *
+pair_coeff    8   11 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE3 ~ *
+pair_coeff    8   12 lj/cut/coul/long     0.044449     2.866671  # CGE10 HGE4 ~ *
+pair_coeff    8   13 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE5 ~ *
+pair_coeff    8   14 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE6 ~ *
+pair_coeff    8   15 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE13 ~ *
+pair_coeff    8   16 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE14 ~ *
+pair_coeff    8   17 lj/cut/coul/long     0.044449     2.913669  # CGE10 HGE15 ~ *
+pair_coeff    8   18 lj/cut/coul/long     0.027852     3.447500  # CGE10 CGE5 ~ *
+pair_coeff    8   19 lj/cut/coul/long     0.029888     3.472037  # CGE10 CGE6 ~ *
+pair_coeff    8   20 lj/cut/coul/long     0.029888     3.472037  # CGE10 CGE7 ~ *
+pair_coeff    8   21 lj/cut/coul/long     0.035130     3.568501  # CGE10 CGE8 ~ *
+pair_coeff    8   22 lj/cut/coul/long     0.049682     3.170415  # CGE10 OGE1 ~ *
+pair_coeff    8   23 lj/cut/coul/long     0.049682     3.170415  # CGE10 OGE2 ~ *
+pair_coeff    8   24 lj/cut/coul/long     0.027852     3.447500  # CGE10 CGE9 ~ *
+pair_coeff    8   25 lj/cut/coul/long     0.018778     2.913669  # CGE10 HGE7 ~ *
+pair_coeff    8   26 lj/cut/coul/long     0.018778     2.913669  # CGE10 HGE8 ~ *
+pair_coeff    8   27 lj/cut/coul/long     0.018778     2.913669  # CGE10 HGE9 ~ *
+pair_coeff    8   28 lj/cut/coul/long     0.018778     2.913669  # CGE10 HGE10 ~ *
+pair_coeff    8   29 lj/cut/coul/long     0.018778     2.913669  # CGE10 HGE11 ~ *
+pair_coeff    8   30 lj/cut/coul/long     0.018778     2.913669  # CGE10 HGE12 ~ *
+pair_coeff    8   31 lj/cut/coul/long     0.060845     3.322094  # CGE10 NCOL1 ~ *
+pair_coeff    8   32 lj/cut/coul/long     0.037911     3.447500  # CGE10 CCOL1 ~ *
+pair_coeff    8   33 lj/cut/coul/long     0.037911     3.447500  # CGE10 CCOL2 ~ *
+pair_coeff    8   34 lj/cut/coul/long     0.037911     3.447500  # CGE10 CCOL3 ~ *
+pair_coeff    8   35 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL1 ~ *
+pair_coeff    8   36 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL2 ~ *
+pair_coeff    8   37 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL3 ~ *
+pair_coeff    8   38 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL4 ~ *
+pair_coeff    8   39 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL5 ~ *
+pair_coeff    8   40 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL6 ~ *
+pair_coeff    8   41 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL7 ~ *
+pair_coeff    8   42 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL8 ~ *
+pair_coeff    8   43 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL9 ~ *
+pair_coeff    8   44 lj/cut/coul/long     0.037911     3.447500  # CGE10 CCOL4 ~ *
+pair_coeff    8   45 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL10 ~ *
+pair_coeff    8   46 lj/cut/coul/long     0.037911     3.447500  # CGE10 CCOL5 ~ *
+pair_coeff    8   47 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL11 ~ *
+pair_coeff    8   48 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL12 ~ *
+pair_coeff    8   49 lj/cut/coul/long     0.025560     2.913669  # CGE10 HCOL13 ~ *
+pair_coeff    8   50 lj/cut/coul/long     0.060845     3.254974  # CGE10 OCOL1 ~ *
+pair_coeff    8   51 lj/cut/coul/long     0.000000     0.000000  # CGE10 HCOL14 ~ *
+pair_coeff    9    9 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE1 ~ *
+pair_coeff    9   10 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE2 ~ *
+pair_coeff    9   11 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE3 ~ *
+pair_coeff    9   12 lj/cut/coul/long     0.029968     2.422780  # HGE1 HGE4 ~ *
+pair_coeff    9   13 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE5 ~ *
+pair_coeff    9   14 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE6 ~ *
+pair_coeff    9   15 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE13 ~ *
+pair_coeff    9   16 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE14 ~ *
+pair_coeff    9   17 lj/cut/coul/long     0.029968     2.462500  # HGE1 HGE15 ~ *
+pair_coeff    9   18 lj/cut/coul/long     0.018778     2.913669  # HGE1 CGE5 ~ *
+pair_coeff    9   19 lj/cut/coul/long     0.020150     2.934408  # HGE1 CGE6 ~ *
+pair_coeff    9   20 lj/cut/coul/long     0.020150     2.934408  # HGE1 CGE7 ~ *
+pair_coeff    9   21 lj/cut/coul/long     0.023685     3.015934  # HGE1 CGE8 ~ *
+pair_coeff    9   22 lj/cut/coul/long     0.033496     2.679490  # HGE1 OGE1 ~ *
+pair_coeff    9   23 lj/cut/coul/long     0.033496     2.679490  # HGE1 OGE2 ~ *
+pair_coeff    9   24 lj/cut/coul/long     0.018778     2.913669  # HGE1 CGE9 ~ *
+pair_coeff    9   25 lj/cut/coul/long     0.012660     2.462500  # HGE1 HGE7 ~ *
+pair_coeff    9   26 lj/cut/coul/long     0.012660     2.462500  # HGE1 HGE8 ~ *
+pair_coeff    9   27 lj/cut/coul/long     0.012660     2.462500  # HGE1 HGE9 ~ *
+pair_coeff    9   28 lj/cut/coul/long     0.012660     2.462500  # HGE1 HGE10 ~ *
+pair_coeff    9   29 lj/cut/coul/long     0.012660     2.462500  # HGE1 HGE11 ~ *
+pair_coeff    9   30 lj/cut/coul/long     0.012660     2.462500  # HGE1 HGE12 ~ *
+pair_coeff    9   31 lj/cut/coul/long     0.041022     2.807682  # HGE1 NCOL1 ~ *
+pair_coeff    9   32 lj/cut/coul/long     0.025560     2.913669  # HGE1 CCOL1 ~ *
+pair_coeff    9   33 lj/cut/coul/long     0.025560     2.913669  # HGE1 CCOL2 ~ *
+pair_coeff    9   34 lj/cut/coul/long     0.025560     2.913669  # HGE1 CCOL3 ~ *
+pair_coeff    9   35 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL1 ~ *
+pair_coeff    9   36 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL2 ~ *
+pair_coeff    9   37 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL3 ~ *
+pair_coeff    9   38 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL4 ~ *
+pair_coeff    9   39 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL5 ~ *
+pair_coeff    9   40 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL6 ~ *
+pair_coeff    9   41 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL7 ~ *
+pair_coeff    9   42 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL8 ~ *
+pair_coeff    9   43 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL9 ~ *
+pair_coeff    9   44 lj/cut/coul/long     0.025560     2.913669  # HGE1 CCOL4 ~ *
+pair_coeff    9   45 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL10 ~ *
+pair_coeff    9   46 lj/cut/coul/long     0.025560     2.913669  # HGE1 CCOL5 ~ *
+pair_coeff    9   47 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL11 ~ *
+pair_coeff    9   48 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL12 ~ *
+pair_coeff    9   49 lj/cut/coul/long     0.017233     2.462500  # HGE1 HCOL13 ~ *
+pair_coeff    9   50 lj/cut/coul/long     0.041022     2.750955  # HGE1 OCOL1 ~ *
+pair_coeff    9   51 lj/cut/coul/long     0.000000     0.000000  # HGE1 HCOL14 ~ *
+pair_coeff   10   10 lj/cut/coul/long     0.029968     2.462500  # HGE2 HGE2 ~ *
+pair_coeff   10   11 lj/cut/coul/long     0.029968     2.462500  # HGE2 HGE3 ~ *
+pair_coeff   10   12 lj/cut/coul/long     0.029968     2.422780  # HGE2 HGE4 ~ *
+pair_coeff   10   13 lj/cut/coul/long     0.029968     2.462500  # HGE2 HGE5 ~ *
+pair_coeff   10   14 lj/cut/coul/long     0.029968     2.462500  # HGE2 HGE6 ~ *
+pair_coeff   10   15 lj/cut/coul/long     0.029968     2.462500  # HGE2 HGE13 ~ *
+pair_coeff   10   16 lj/cut/coul/long     0.029968     2.462500  # HGE2 HGE14 ~ *
+pair_coeff   10   17 lj/cut/coul/long     0.029968     2.462500  # HGE2 HGE15 ~ *
+pair_coeff   10   18 lj/cut/coul/long     0.018778     2.913669  # HGE2 CGE5 ~ *
+pair_coeff   10   19 lj/cut/coul/long     0.020150     2.934408  # HGE2 CGE6 ~ *
+pair_coeff   10   20 lj/cut/coul/long     0.020150     2.934408  # HGE2 CGE7 ~ *
+pair_coeff   10   21 lj/cut/coul/long     0.023685     3.015934  # HGE2 CGE8 ~ *
+pair_coeff   10   22 lj/cut/coul/long     0.033496     2.679490  # HGE2 OGE1 ~ *
+pair_coeff   10   23 lj/cut/coul/long     0.033496     2.679490  # HGE2 OGE2 ~ *
+pair_coeff   10   24 lj/cut/coul/long     0.018778     2.913669  # HGE2 CGE9 ~ *
+pair_coeff   10   25 lj/cut/coul/long     0.012660     2.462500  # HGE2 HGE7 ~ *
+pair_coeff   10   26 lj/cut/coul/long     0.012660     2.462500  # HGE2 HGE8 ~ *
+pair_coeff   10   27 lj/cut/coul/long     0.012660     2.462500  # HGE2 HGE9 ~ *
+pair_coeff   10   28 lj/cut/coul/long     0.012660     2.462500  # HGE2 HGE10 ~ *
+pair_coeff   10   29 lj/cut/coul/long     0.012660     2.462500  # HGE2 HGE11 ~ *
+pair_coeff   10   30 lj/cut/coul/long     0.012660     2.462500  # HGE2 HGE12 ~ *
+pair_coeff   10   31 lj/cut/coul/long     0.041022     2.807682  # HGE2 NCOL1 ~ *
+pair_coeff   10   32 lj/cut/coul/long     0.025560     2.913669  # HGE2 CCOL1 ~ *
+pair_coeff   10   33 lj/cut/coul/long     0.025560     2.913669  # HGE2 CCOL2 ~ *
+pair_coeff   10   34 lj/cut/coul/long     0.025560     2.913669  # HGE2 CCOL3 ~ *
+pair_coeff   10   35 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL1 ~ *
+pair_coeff   10   36 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL2 ~ *
+pair_coeff   10   37 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL3 ~ *
+pair_coeff   10   38 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL4 ~ *
+pair_coeff   10   39 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL5 ~ *
+pair_coeff   10   40 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL6 ~ *
+pair_coeff   10   41 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL7 ~ *
+pair_coeff   10   42 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL8 ~ *
+pair_coeff   10   43 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL9 ~ *
+pair_coeff   10   44 lj/cut/coul/long     0.025560     2.913669  # HGE2 CCOL4 ~ *
+pair_coeff   10   45 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL10 ~ *
+pair_coeff   10   46 lj/cut/coul/long     0.025560     2.913669  # HGE2 CCOL5 ~ *
+pair_coeff   10   47 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL11 ~ *
+pair_coeff   10   48 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL12 ~ *
+pair_coeff   10   49 lj/cut/coul/long     0.017233     2.462500  # HGE2 HCOL13 ~ *
+pair_coeff   10   50 lj/cut/coul/long     0.041022     2.750955  # HGE2 OCOL1 ~ *
+pair_coeff   10   51 lj/cut/coul/long     0.000000     0.000000  # HGE2 HCOL14 ~ *
+pair_coeff   11   11 lj/cut/coul/long     0.029968     2.462500  # HGE3 HGE3 ~ *
+pair_coeff   11   12 lj/cut/coul/long     0.029968     2.422780  # HGE3 HGE4 ~ *
+pair_coeff   11   13 lj/cut/coul/long     0.029968     2.462500  # HGE3 HGE5 ~ *
+pair_coeff   11   14 lj/cut/coul/long     0.029968     2.462500  # HGE3 HGE6 ~ *
+pair_coeff   11   15 lj/cut/coul/long     0.029968     2.462500  # HGE3 HGE13 ~ *
+pair_coeff   11   16 lj/cut/coul/long     0.029968     2.462500  # HGE3 HGE14 ~ *
+pair_coeff   11   17 lj/cut/coul/long     0.029968     2.462500  # HGE3 HGE15 ~ *
+pair_coeff   11   18 lj/cut/coul/long     0.018778     2.913669  # HGE3 CGE5 ~ *
+pair_coeff   11   19 lj/cut/coul/long     0.020150     2.934408  # HGE3 CGE6 ~ *
+pair_coeff   11   20 lj/cut/coul/long     0.020150     2.934408  # HGE3 CGE7 ~ *
+pair_coeff   11   21 lj/cut/coul/long     0.023685     3.015934  # HGE3 CGE8 ~ *
+pair_coeff   11   22 lj/cut/coul/long     0.033496     2.679490  # HGE3 OGE1 ~ *
+pair_coeff   11   23 lj/cut/coul/long     0.033496     2.679490  # HGE3 OGE2 ~ *
+pair_coeff   11   24 lj/cut/coul/long     0.018778     2.913669  # HGE3 CGE9 ~ *
+pair_coeff   11   25 lj/cut/coul/long     0.012660     2.462500  # HGE3 HGE7 ~ *
+pair_coeff   11   26 lj/cut/coul/long     0.012660     2.462500  # HGE3 HGE8 ~ *
+pair_coeff   11   27 lj/cut/coul/long     0.012660     2.462500  # HGE3 HGE9 ~ *
+pair_coeff   11   28 lj/cut/coul/long     0.012660     2.462500  # HGE3 HGE10 ~ *
+pair_coeff   11   29 lj/cut/coul/long     0.012660     2.462500  # HGE3 HGE11 ~ *
+pair_coeff   11   30 lj/cut/coul/long     0.012660     2.462500  # HGE3 HGE12 ~ *
+pair_coeff   11   31 lj/cut/coul/long     0.041022     2.807682  # HGE3 NCOL1 ~ *
+pair_coeff   11   32 lj/cut/coul/long     0.025560     2.913669  # HGE3 CCOL1 ~ *
+pair_coeff   11   33 lj/cut/coul/long     0.025560     2.913669  # HGE3 CCOL2 ~ *
+pair_coeff   11   34 lj/cut/coul/long     0.025560     2.913669  # HGE3 CCOL3 ~ *
+pair_coeff   11   35 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL1 ~ *
+pair_coeff   11   36 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL2 ~ *
+pair_coeff   11   37 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL3 ~ *
+pair_coeff   11   38 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL4 ~ *
+pair_coeff   11   39 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL5 ~ *
+pair_coeff   11   40 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL6 ~ *
+pair_coeff   11   41 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL7 ~ *
+pair_coeff   11   42 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL8 ~ *
+pair_coeff   11   43 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL9 ~ *
+pair_coeff   11   44 lj/cut/coul/long     0.025560     2.913669  # HGE3 CCOL4 ~ *
+pair_coeff   11   45 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL10 ~ *
+pair_coeff   11   46 lj/cut/coul/long     0.025560     2.913669  # HGE3 CCOL5 ~ *
+pair_coeff   11   47 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL11 ~ *
+pair_coeff   11   48 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL12 ~ *
+pair_coeff   11   49 lj/cut/coul/long     0.017233     2.462500  # HGE3 HCOL13 ~ *
+pair_coeff   11   50 lj/cut/coul/long     0.041022     2.750955  # HGE3 OCOL1 ~ *
+pair_coeff   11   51 lj/cut/coul/long     0.000000     0.000000  # HGE3 HCOL14 ~ *
+pair_coeff   12   12 lj/cut/coul/long     0.029968     2.383700  # HGE4 HGE4 ~ *
+pair_coeff   12   13 lj/cut/coul/long     0.029968     2.422780  # HGE4 HGE5 ~ *
+pair_coeff   12   14 lj/cut/coul/long     0.029968     2.422780  # HGE4 HGE6 ~ *
+pair_coeff   12   15 lj/cut/coul/long     0.029968     2.422780  # HGE4 HGE13 ~ *
+pair_coeff   12   16 lj/cut/coul/long     0.029968     2.422780  # HGE4 HGE14 ~ *
+pair_coeff   12   17 lj/cut/coul/long     0.029968     2.422780  # HGE4 HGE15 ~ *
+pair_coeff   12   18 lj/cut/coul/long     0.018778     2.866671  # HGE4 CGE5 ~ *
+pair_coeff   12   19 lj/cut/coul/long     0.020150     2.887075  # HGE4 CGE6 ~ *
+pair_coeff   12   20 lj/cut/coul/long     0.020150     2.887075  # HGE4 CGE7 ~ *
+pair_coeff   12   21 lj/cut/coul/long     0.023685     2.967287  # HGE4 CGE8 ~ *
+pair_coeff   12   22 lj/cut/coul/long     0.033496     2.636270  # HGE4 OGE1 ~ *
+pair_coeff   12   23 lj/cut/coul/long     0.033496     2.636270  # HGE4 OGE2 ~ *
+pair_coeff   12   24 lj/cut/coul/long     0.018778     2.866671  # HGE4 CGE9 ~ *
+pair_coeff   12   25 lj/cut/coul/long     0.012660     2.422780  # HGE4 HGE7 ~ *
+pair_coeff   12   26 lj/cut/coul/long     0.012660     2.422780  # HGE4 HGE8 ~ *
+pair_coeff   12   27 lj/cut/coul/long     0.012660     2.422780  # HGE4 HGE9 ~ *
+pair_coeff   12   28 lj/cut/coul/long     0.012660     2.422780  # HGE4 HGE10 ~ *
+pair_coeff   12   29 lj/cut/coul/long     0.012660     2.422780  # HGE4 HGE11 ~ *
+pair_coeff   12   30 lj/cut/coul/long     0.012660     2.422780  # HGE4 HGE12 ~ *
+pair_coeff   12   31 lj/cut/coul/long     0.041022     2.762394  # HGE4 NCOL1 ~ *
+pair_coeff   12   32 lj/cut/coul/long     0.025560     2.866671  # HGE4 CCOL1 ~ *
+pair_coeff   12   33 lj/cut/coul/long     0.025560     2.866671  # HGE4 CCOL2 ~ *
+pair_coeff   12   34 lj/cut/coul/long     0.025560     2.866671  # HGE4 CCOL3 ~ *
+pair_coeff   12   35 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL1 ~ *
+pair_coeff   12   36 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL2 ~ *
+pair_coeff   12   37 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL3 ~ *
+pair_coeff   12   38 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL4 ~ *
+pair_coeff   12   39 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL5 ~ *
+pair_coeff   12   40 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL6 ~ *
+pair_coeff   12   41 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL7 ~ *
+pair_coeff   12   42 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL8 ~ *
+pair_coeff   12   43 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL9 ~ *
+pair_coeff   12   44 lj/cut/coul/long     0.025560     2.866671  # HGE4 CCOL4 ~ *
+pair_coeff   12   45 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL10 ~ *
+pair_coeff   12   46 lj/cut/coul/long     0.025560     2.866671  # HGE4 CCOL5 ~ *
+pair_coeff   12   47 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL11 ~ *
+pair_coeff   12   48 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL12 ~ *
+pair_coeff   12   49 lj/cut/coul/long     0.017233     2.422780  # HGE4 HCOL13 ~ *
+pair_coeff   12   50 lj/cut/coul/long     0.041022     2.706582  # HGE4 OCOL1 ~ *
+pair_coeff   12   51 lj/cut/coul/long     0.000000     0.000000  # HGE4 HCOL14 ~ *
+pair_coeff   13   13 lj/cut/coul/long     0.029968     2.462500  # HGE5 HGE5 ~ *
+pair_coeff   13   14 lj/cut/coul/long     0.029968     2.462500  # HGE5 HGE6 ~ *
+pair_coeff   13   15 lj/cut/coul/long     0.029968     2.462500  # HGE5 HGE13 ~ *
+pair_coeff   13   16 lj/cut/coul/long     0.029968     2.462500  # HGE5 HGE14 ~ *
+pair_coeff   13   17 lj/cut/coul/long     0.029968     2.462500  # HGE5 HGE15 ~ *
+pair_coeff   13   18 lj/cut/coul/long     0.018778     2.913669  # HGE5 CGE5 ~ *
+pair_coeff   13   19 lj/cut/coul/long     0.020150     2.934408  # HGE5 CGE6 ~ *
+pair_coeff   13   20 lj/cut/coul/long     0.020150     2.934408  # HGE5 CGE7 ~ *
+pair_coeff   13   21 lj/cut/coul/long     0.023685     3.015934  # HGE5 CGE8 ~ *
+pair_coeff   13   22 lj/cut/coul/long     0.033496     2.679490  # HGE5 OGE1 ~ *
+pair_coeff   13   23 lj/cut/coul/long     0.033496     2.679490  # HGE5 OGE2 ~ *
+pair_coeff   13   24 lj/cut/coul/long     0.018778     2.913669  # HGE5 CGE9 ~ *
+pair_coeff   13   25 lj/cut/coul/long     0.012660     2.462500  # HGE5 HGE7 ~ *
+pair_coeff   13   26 lj/cut/coul/long     0.012660     2.462500  # HGE5 HGE8 ~ *
+pair_coeff   13   27 lj/cut/coul/long     0.012660     2.462500  # HGE5 HGE9 ~ *
+pair_coeff   13   28 lj/cut/coul/long     0.012660     2.462500  # HGE5 HGE10 ~ *
+pair_coeff   13   29 lj/cut/coul/long     0.012660     2.462500  # HGE5 HGE11 ~ *
+pair_coeff   13   30 lj/cut/coul/long     0.012660     2.462500  # HGE5 HGE12 ~ *
+pair_coeff   13   31 lj/cut/coul/long     0.041022     2.807682  # HGE5 NCOL1 ~ *
+pair_coeff   13   32 lj/cut/coul/long     0.025560     2.913669  # HGE5 CCOL1 ~ *
+pair_coeff   13   33 lj/cut/coul/long     0.025560     2.913669  # HGE5 CCOL2 ~ *
+pair_coeff   13   34 lj/cut/coul/long     0.025560     2.913669  # HGE5 CCOL3 ~ *
+pair_coeff   13   35 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL1 ~ *
+pair_coeff   13   36 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL2 ~ *
+pair_coeff   13   37 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL3 ~ *
+pair_coeff   13   38 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL4 ~ *
+pair_coeff   13   39 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL5 ~ *
+pair_coeff   13   40 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL6 ~ *
+pair_coeff   13   41 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL7 ~ *
+pair_coeff   13   42 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL8 ~ *
+pair_coeff   13   43 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL9 ~ *
+pair_coeff   13   44 lj/cut/coul/long     0.025560     2.913669  # HGE5 CCOL4 ~ *
+pair_coeff   13   45 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL10 ~ *
+pair_coeff   13   46 lj/cut/coul/long     0.025560     2.913669  # HGE5 CCOL5 ~ *
+pair_coeff   13   47 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL11 ~ *
+pair_coeff   13   48 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL12 ~ *
+pair_coeff   13   49 lj/cut/coul/long     0.017233     2.462500  # HGE5 HCOL13 ~ *
+pair_coeff   13   50 lj/cut/coul/long     0.041022     2.750955  # HGE5 OCOL1 ~ *
+pair_coeff   13   51 lj/cut/coul/long     0.000000     0.000000  # HGE5 HCOL14 ~ *
+pair_coeff   14   14 lj/cut/coul/long     0.029968     2.462500  # HGE6 HGE6 ~ *
+pair_coeff   14   15 lj/cut/coul/long     0.029968     2.462500  # HGE6 HGE13 ~ *
+pair_coeff   14   16 lj/cut/coul/long     0.029968     2.462500  # HGE6 HGE14 ~ *
+pair_coeff   14   17 lj/cut/coul/long     0.029968     2.462500  # HGE6 HGE15 ~ *
+pair_coeff   14   18 lj/cut/coul/long     0.018778     2.913669  # HGE6 CGE5 ~ *
+pair_coeff   14   19 lj/cut/coul/long     0.020150     2.934408  # HGE6 CGE6 ~ *
+pair_coeff   14   20 lj/cut/coul/long     0.020150     2.934408  # HGE6 CGE7 ~ *
+pair_coeff   14   21 lj/cut/coul/long     0.023685     3.015934  # HGE6 CGE8 ~ *
+pair_coeff   14   22 lj/cut/coul/long     0.033496     2.679490  # HGE6 OGE1 ~ *
+pair_coeff   14   23 lj/cut/coul/long     0.033496     2.679490  # HGE6 OGE2 ~ *
+pair_coeff   14   24 lj/cut/coul/long     0.018778     2.913669  # HGE6 CGE9 ~ *
+pair_coeff   14   25 lj/cut/coul/long     0.012660     2.462500  # HGE6 HGE7 ~ *
+pair_coeff   14   26 lj/cut/coul/long     0.012660     2.462500  # HGE6 HGE8 ~ *
+pair_coeff   14   27 lj/cut/coul/long     0.012660     2.462500  # HGE6 HGE9 ~ *
+pair_coeff   14   28 lj/cut/coul/long     0.012660     2.462500  # HGE6 HGE10 ~ *
+pair_coeff   14   29 lj/cut/coul/long     0.012660     2.462500  # HGE6 HGE11 ~ *
+pair_coeff   14   30 lj/cut/coul/long     0.012660     2.462500  # HGE6 HGE12 ~ *
+pair_coeff   14   31 lj/cut/coul/long     0.041022     2.807682  # HGE6 NCOL1 ~ *
+pair_coeff   14   32 lj/cut/coul/long     0.025560     2.913669  # HGE6 CCOL1 ~ *
+pair_coeff   14   33 lj/cut/coul/long     0.025560     2.913669  # HGE6 CCOL2 ~ *
+pair_coeff   14   34 lj/cut/coul/long     0.025560     2.913669  # HGE6 CCOL3 ~ *
+pair_coeff   14   35 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL1 ~ *
+pair_coeff   14   36 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL2 ~ *
+pair_coeff   14   37 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL3 ~ *
+pair_coeff   14   38 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL4 ~ *
+pair_coeff   14   39 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL5 ~ *
+pair_coeff   14   40 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL6 ~ *
+pair_coeff   14   41 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL7 ~ *
+pair_coeff   14   42 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL8 ~ *
+pair_coeff   14   43 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL9 ~ *
+pair_coeff   14   44 lj/cut/coul/long     0.025560     2.913669  # HGE6 CCOL4 ~ *
+pair_coeff   14   45 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL10 ~ *
+pair_coeff   14   46 lj/cut/coul/long     0.025560     2.913669  # HGE6 CCOL5 ~ *
+pair_coeff   14   47 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL11 ~ *
+pair_coeff   14   48 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL12 ~ *
+pair_coeff   14   49 lj/cut/coul/long     0.017233     2.462500  # HGE6 HCOL13 ~ *
+pair_coeff   14   50 lj/cut/coul/long     0.041022     2.750955  # HGE6 OCOL1 ~ *
+pair_coeff   14   51 lj/cut/coul/long     0.000000     0.000000  # HGE6 HCOL14 ~ *
+pair_coeff   15   15 lj/cut/coul/long     0.029968     2.462500  # HGE13 HGE13 ~ *
+pair_coeff   15   16 lj/cut/coul/long     0.029968     2.462500  # HGE13 HGE14 ~ *
+pair_coeff   15   17 lj/cut/coul/long     0.029968     2.462500  # HGE13 HGE15 ~ *
+pair_coeff   15   18 lj/cut/coul/long     0.018778     2.913669  # HGE13 CGE5 ~ *
+pair_coeff   15   19 lj/cut/coul/long     0.020150     2.934408  # HGE13 CGE6 ~ *
+pair_coeff   15   20 lj/cut/coul/long     0.020150     2.934408  # HGE13 CGE7 ~ *
+pair_coeff   15   21 lj/cut/coul/long     0.023685     3.015934  # HGE13 CGE8 ~ *
+pair_coeff   15   22 lj/cut/coul/long     0.033496     2.679490  # HGE13 OGE1 ~ *
+pair_coeff   15   23 lj/cut/coul/long     0.033496     2.679490  # HGE13 OGE2 ~ *
+pair_coeff   15   24 lj/cut/coul/long     0.018778     2.913669  # HGE13 CGE9 ~ *
+pair_coeff   15   25 lj/cut/coul/long     0.012660     2.462500  # HGE13 HGE7 ~ *
+pair_coeff   15   26 lj/cut/coul/long     0.012660     2.462500  # HGE13 HGE8 ~ *
+pair_coeff   15   27 lj/cut/coul/long     0.012660     2.462500  # HGE13 HGE9 ~ *
+pair_coeff   15   28 lj/cut/coul/long     0.012660     2.462500  # HGE13 HGE10 ~ *
+pair_coeff   15   29 lj/cut/coul/long     0.012660     2.462500  # HGE13 HGE11 ~ *
+pair_coeff   15   30 lj/cut/coul/long     0.012660     2.462500  # HGE13 HGE12 ~ *
+pair_coeff   15   31 lj/cut/coul/long     0.041022     2.807682  # HGE13 NCOL1 ~ *
+pair_coeff   15   32 lj/cut/coul/long     0.025560     2.913669  # HGE13 CCOL1 ~ *
+pair_coeff   15   33 lj/cut/coul/long     0.025560     2.913669  # HGE13 CCOL2 ~ *
+pair_coeff   15   34 lj/cut/coul/long     0.025560     2.913669  # HGE13 CCOL3 ~ *
+pair_coeff   15   35 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL1 ~ *
+pair_coeff   15   36 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL2 ~ *
+pair_coeff   15   37 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL3 ~ *
+pair_coeff   15   38 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL4 ~ *
+pair_coeff   15   39 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL5 ~ *
+pair_coeff   15   40 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL6 ~ *
+pair_coeff   15   41 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL7 ~ *
+pair_coeff   15   42 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL8 ~ *
+pair_coeff   15   43 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL9 ~ *
+pair_coeff   15   44 lj/cut/coul/long     0.025560     2.913669  # HGE13 CCOL4 ~ *
+pair_coeff   15   45 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL10 ~ *
+pair_coeff   15   46 lj/cut/coul/long     0.025560     2.913669  # HGE13 CCOL5 ~ *
+pair_coeff   15   47 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL11 ~ *
+pair_coeff   15   48 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL12 ~ *
+pair_coeff   15   49 lj/cut/coul/long     0.017233     2.462500  # HGE13 HCOL13 ~ *
+pair_coeff   15   50 lj/cut/coul/long     0.041022     2.750955  # HGE13 OCOL1 ~ *
+pair_coeff   15   51 lj/cut/coul/long     0.000000     0.000000  # HGE13 HCOL14 ~ *
+pair_coeff   16   16 lj/cut/coul/long     0.029968     2.462500  # HGE14 HGE14 ~ *
+pair_coeff   16   17 lj/cut/coul/long     0.029968     2.462500  # HGE14 HGE15 ~ *
+pair_coeff   16   18 lj/cut/coul/long     0.018778     2.913669  # HGE14 CGE5 ~ *
+pair_coeff   16   19 lj/cut/coul/long     0.020150     2.934408  # HGE14 CGE6 ~ *
+pair_coeff   16   20 lj/cut/coul/long     0.020150     2.934408  # HGE14 CGE7 ~ *
+pair_coeff   16   21 lj/cut/coul/long     0.023685     3.015934  # HGE14 CGE8 ~ *
+pair_coeff   16   22 lj/cut/coul/long     0.033496     2.679490  # HGE14 OGE1 ~ *
+pair_coeff   16   23 lj/cut/coul/long     0.033496     2.679490  # HGE14 OGE2 ~ *
+pair_coeff   16   24 lj/cut/coul/long     0.018778     2.913669  # HGE14 CGE9 ~ *
+pair_coeff   16   25 lj/cut/coul/long     0.012660     2.462500  # HGE14 HGE7 ~ *
+pair_coeff   16   26 lj/cut/coul/long     0.012660     2.462500  # HGE14 HGE8 ~ *
+pair_coeff   16   27 lj/cut/coul/long     0.012660     2.462500  # HGE14 HGE9 ~ *
+pair_coeff   16   28 lj/cut/coul/long     0.012660     2.462500  # HGE14 HGE10 ~ *
+pair_coeff   16   29 lj/cut/coul/long     0.012660     2.462500  # HGE14 HGE11 ~ *
+pair_coeff   16   30 lj/cut/coul/long     0.012660     2.462500  # HGE14 HGE12 ~ *
+pair_coeff   16   31 lj/cut/coul/long     0.041022     2.807682  # HGE14 NCOL1 ~ *
+pair_coeff   16   32 lj/cut/coul/long     0.025560     2.913669  # HGE14 CCOL1 ~ *
+pair_coeff   16   33 lj/cut/coul/long     0.025560     2.913669  # HGE14 CCOL2 ~ *
+pair_coeff   16   34 lj/cut/coul/long     0.025560     2.913669  # HGE14 CCOL3 ~ *
+pair_coeff   16   35 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL1 ~ *
+pair_coeff   16   36 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL2 ~ *
+pair_coeff   16   37 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL3 ~ *
+pair_coeff   16   38 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL4 ~ *
+pair_coeff   16   39 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL5 ~ *
+pair_coeff   16   40 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL6 ~ *
+pair_coeff   16   41 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL7 ~ *
+pair_coeff   16   42 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL8 ~ *
+pair_coeff   16   43 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL9 ~ *
+pair_coeff   16   44 lj/cut/coul/long     0.025560     2.913669  # HGE14 CCOL4 ~ *
+pair_coeff   16   45 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL10 ~ *
+pair_coeff   16   46 lj/cut/coul/long     0.025560     2.913669  # HGE14 CCOL5 ~ *
+pair_coeff   16   47 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL11 ~ *
+pair_coeff   16   48 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL12 ~ *
+pair_coeff   16   49 lj/cut/coul/long     0.017233     2.462500  # HGE14 HCOL13 ~ *
+pair_coeff   16   50 lj/cut/coul/long     0.041022     2.750955  # HGE14 OCOL1 ~ *
+pair_coeff   16   51 lj/cut/coul/long     0.000000     0.000000  # HGE14 HCOL14 ~ *
+pair_coeff   17   17 lj/cut/coul/long     0.029968     2.462500  # HGE15 HGE15 ~ *
+pair_coeff   17   18 lj/cut/coul/long     0.018778     2.913669  # HGE15 CGE5 ~ *
+pair_coeff   17   19 lj/cut/coul/long     0.020150     2.934408  # HGE15 CGE6 ~ *
+pair_coeff   17   20 lj/cut/coul/long     0.020150     2.934408  # HGE15 CGE7 ~ *
+pair_coeff   17   21 lj/cut/coul/long     0.023685     3.015934  # HGE15 CGE8 ~ *
+pair_coeff   17   22 lj/cut/coul/long     0.033496     2.679490  # HGE15 OGE1 ~ *
+pair_coeff   17   23 lj/cut/coul/long     0.033496     2.679490  # HGE15 OGE2 ~ *
+pair_coeff   17   24 lj/cut/coul/long     0.018778     2.913669  # HGE15 CGE9 ~ *
+pair_coeff   17   25 lj/cut/coul/long     0.012660     2.462500  # HGE15 HGE7 ~ *
+pair_coeff   17   26 lj/cut/coul/long     0.012660     2.462500  # HGE15 HGE8 ~ *
+pair_coeff   17   27 lj/cut/coul/long     0.012660     2.462500  # HGE15 HGE9 ~ *
+pair_coeff   17   28 lj/cut/coul/long     0.012660     2.462500  # HGE15 HGE10 ~ *
+pair_coeff   17   29 lj/cut/coul/long     0.012660     2.462500  # HGE15 HGE11 ~ *
+pair_coeff   17   30 lj/cut/coul/long     0.012660     2.462500  # HGE15 HGE12 ~ *
+pair_coeff   17   31 lj/cut/coul/long     0.041022     2.807682  # HGE15 NCOL1 ~ *
+pair_coeff   17   32 lj/cut/coul/long     0.025560     2.913669  # HGE15 CCOL1 ~ *
+pair_coeff   17   33 lj/cut/coul/long     0.025560     2.913669  # HGE15 CCOL2 ~ *
+pair_coeff   17   34 lj/cut/coul/long     0.025560     2.913669  # HGE15 CCOL3 ~ *
+pair_coeff   17   35 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL1 ~ *
+pair_coeff   17   36 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL2 ~ *
+pair_coeff   17   37 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL3 ~ *
+pair_coeff   17   38 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL4 ~ *
+pair_coeff   17   39 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL5 ~ *
+pair_coeff   17   40 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL6 ~ *
+pair_coeff   17   41 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL7 ~ *
+pair_coeff   17   42 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL8 ~ *
+pair_coeff   17   43 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL9 ~ *
+pair_coeff   17   44 lj/cut/coul/long     0.025560     2.913669  # HGE15 CCOL4 ~ *
+pair_coeff   17   45 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL10 ~ *
+pair_coeff   17   46 lj/cut/coul/long     0.025560     2.913669  # HGE15 CCOL5 ~ *
+pair_coeff   17   47 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL11 ~ *
+pair_coeff   17   48 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL12 ~ *
+pair_coeff   17   49 lj/cut/coul/long     0.017233     2.462500  # HGE15 HCOL13 ~ *
+pair_coeff   17   50 lj/cut/coul/long     0.041022     2.750955  # HGE15 OCOL1 ~ *
+pair_coeff   17   51 lj/cut/coul/long     0.000000     0.000000  # HGE15 HCOL14 ~ *
+pair_coeff   18   18 lj/cut/coul/long     0.065999     3.447500  # CGE5 CGE5 *
+pair_coeff   18   19 lj/cut/coul/long     0.070823     3.472037  # CGE5 CGE6 *
+pair_coeff   18   20 lj/cut/coul/long     0.070823     3.472037  # CGE5 CGE7 *
+pair_coeff   18   21 lj/cut/coul/long     0.083246     3.568501  # CGE5 CGE8 *
+pair_coeff   18   22 lj/cut/coul/long     0.117728     3.170415  # CGE5 OGE1 *
+pair_coeff   18   23 lj/cut/coul/long     0.117728     3.170415  # CGE5 OGE2 *
+pair_coeff   18   24 lj/cut/coul/long     0.065999     3.447500  # CGE5 CGE9 *
+pair_coeff   18   25 lj/cut/coul/long     0.044497     2.913669  # CGE5 HGE7 *
+pair_coeff   18   26 lj/cut/coul/long     0.044497     2.913669  # CGE5 HGE8 *
+pair_coeff   18   27 lj/cut/coul/long     0.044497     2.913669  # CGE5 HGE9 *
+pair_coeff   18   28 lj/cut/coul/long     0.044497     2.913669  # CGE5 HGE10 *
+pair_coeff   18   29 lj/cut/coul/long     0.044497     2.913669  # CGE5 HGE11 *
+pair_coeff   18   30 lj/cut/coul/long     0.044497     2.913669  # CGE5 HGE12 *
+pair_coeff   18   31 lj/cut/coul/long     0.035982     3.322094  # CGE5 NCOL1 ~ *
+pair_coeff   18   32 lj/cut/coul/long     0.022419     3.447500  # CGE5 CCOL1 ~ *
+pair_coeff   18   33 lj/cut/coul/long     0.022419     3.447500  # CGE5 CCOL2 ~ *
+pair_coeff   18   34 lj/cut/coul/long     0.022419     3.447500  # CGE5 CCOL3 ~ *
+pair_coeff   18   35 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL1 ~ *
+pair_coeff   18   36 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL2 ~ *
+pair_coeff   18   37 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL3 ~ *
+pair_coeff   18   38 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL4 ~ *
+pair_coeff   18   39 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL5 ~ *
+pair_coeff   18   40 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL6 ~ *
+pair_coeff   18   41 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL7 ~ *
+pair_coeff   18   42 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL8 ~ *
+pair_coeff   18   43 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL9 ~ *
+pair_coeff   18   44 lj/cut/coul/long     0.022419     3.447500  # CGE5 CCOL4 ~ *
+pair_coeff   18   45 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL10 ~ *
+pair_coeff   18   46 lj/cut/coul/long     0.022419     3.447500  # CGE5 CCOL5 ~ *
+pair_coeff   18   47 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL11 ~ *
+pair_coeff   18   48 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL12 ~ *
+pair_coeff   18   49 lj/cut/coul/long     0.015115     2.913669  # CGE5 HCOL13 ~ *
+pair_coeff   18   50 lj/cut/coul/long     0.035982     3.254974  # CGE5 OCOL1 ~ *
+pair_coeff   18   51 lj/cut/coul/long     0.000000     0.000000  # CGE5 HCOL14 ~ *
+pair_coeff   19   19 lj/cut/coul/long     0.075999     3.496750  # CGE6 CGE6 *
+pair_coeff   19   20 lj/cut/coul/long     0.075999     3.496750  # CGE6 CGE7 *
+pair_coeff   19   21 lj/cut/coul/long     0.089330     3.593901  # CGE6 CGE8 *
+pair_coeff   19   22 lj/cut/coul/long     0.126332     3.192981  # CGE6 OGE1 *
+pair_coeff   19   23 lj/cut/coul/long     0.126332     3.192981  # CGE6 OGE2 *
+pair_coeff   19   24 lj/cut/coul/long     0.070823     3.472037  # CGE6 CGE9 *
+pair_coeff   19   25 lj/cut/coul/long     0.047749     2.934408  # CGE6 HGE7 *
+pair_coeff   19   26 lj/cut/coul/long     0.047749     2.934408  # CGE6 HGE8 *
+pair_coeff   19   27 lj/cut/coul/long     0.047749     2.934408  # CGE6 HGE9 *
+pair_coeff   19   28 lj/cut/coul/long     0.047749     2.934408  # CGE6 HGE10 *
+pair_coeff   19   29 lj/cut/coul/long     0.047749     2.934408  # CGE6 HGE11 *
+pair_coeff   19   30 lj/cut/coul/long     0.047749     2.934408  # CGE6 HGE12 *
+pair_coeff   19   31 lj/cut/coul/long     0.038611     3.345740  # CGE6 NCOL1 ~ *
+pair_coeff   19   32 lj/cut/coul/long     0.024058     3.472037  # CGE6 CCOL1 ~ *
+pair_coeff   19   33 lj/cut/coul/long     0.024058     3.472037  # CGE6 CCOL2 ~ *
+pair_coeff   19   34 lj/cut/coul/long     0.024058     3.472037  # CGE6 CCOL3 ~ *
+pair_coeff   19   35 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL1 ~ *
+pair_coeff   19   36 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL2 ~ *
+pair_coeff   19   37 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL3 ~ *
+pair_coeff   19   38 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL4 ~ *
+pair_coeff   19   39 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL5 ~ *
+pair_coeff   19   40 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL6 ~ *
+pair_coeff   19   41 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL7 ~ *
+pair_coeff   19   42 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL8 ~ *
+pair_coeff   19   43 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL9 ~ *
+pair_coeff   19   44 lj/cut/coul/long     0.024058     3.472037  # CGE6 CCOL4 ~ *
+pair_coeff   19   45 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL10 ~ *
+pair_coeff   19   46 lj/cut/coul/long     0.024058     3.472037  # CGE6 CCOL5 ~ *
+pair_coeff   19   47 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL11 ~ *
+pair_coeff   19   48 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL12 ~ *
+pair_coeff   19   49 lj/cut/coul/long     0.016220     2.934408  # CGE6 HCOL13 ~ *
+pair_coeff   19   50 lj/cut/coul/long     0.038611     3.278141  # CGE6 OCOL1 ~ *
+pair_coeff   19   51 lj/cut/coul/long     0.000000     0.000000  # CGE6 HCOL14 ~ *
+pair_coeff   20   20 lj/cut/coul/long     0.075999     3.496750  # CGE7 CGE7 *
+pair_coeff   20   21 lj/cut/coul/long     0.089330     3.593901  # CGE7 CGE8 *
+pair_coeff   20   22 lj/cut/coul/long     0.126332     3.192981  # CGE7 OGE1 *
+pair_coeff   20   23 lj/cut/coul/long     0.126332     3.192981  # CGE7 OGE2 *
+pair_coeff   20   24 lj/cut/coul/long     0.070823     3.472037  # CGE7 CGE9 *
+pair_coeff   20   25 lj/cut/coul/long     0.047749     2.934408  # CGE7 HGE7 *
+pair_coeff   20   26 lj/cut/coul/long     0.047749     2.934408  # CGE7 HGE8 *
+pair_coeff   20   27 lj/cut/coul/long     0.047749     2.934408  # CGE7 HGE9 *
+pair_coeff   20   28 lj/cut/coul/long     0.047749     2.934408  # CGE7 HGE10 *
+pair_coeff   20   29 lj/cut/coul/long     0.047749     2.934408  # CGE7 HGE11 *
+pair_coeff   20   30 lj/cut/coul/long     0.047749     2.934408  # CGE7 HGE12 *
+pair_coeff   20   31 lj/cut/coul/long     0.038611     3.345740  # CGE7 NCOL1 ~ *
+pair_coeff   20   32 lj/cut/coul/long     0.024058     3.472037  # CGE7 CCOL1 ~ *
+pair_coeff   20   33 lj/cut/coul/long     0.024058     3.472037  # CGE7 CCOL2 ~ *
+pair_coeff   20   34 lj/cut/coul/long     0.024058     3.472037  # CGE7 CCOL3 ~ *
+pair_coeff   20   35 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL1 ~ *
+pair_coeff   20   36 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL2 ~ *
+pair_coeff   20   37 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL3 ~ *
+pair_coeff   20   38 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL4 ~ *
+pair_coeff   20   39 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL5 ~ *
+pair_coeff   20   40 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL6 ~ *
+pair_coeff   20   41 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL7 ~ *
+pair_coeff   20   42 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL8 ~ *
+pair_coeff   20   43 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL9 ~ *
+pair_coeff   20   44 lj/cut/coul/long     0.024058     3.472037  # CGE7 CCOL4 ~ *
+pair_coeff   20   45 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL10 ~ *
+pair_coeff   20   46 lj/cut/coul/long     0.024058     3.472037  # CGE7 CCOL5 ~ *
+pair_coeff   20   47 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL11 ~ *
+pair_coeff   20   48 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL12 ~ *
+pair_coeff   20   49 lj/cut/coul/long     0.016220     2.934408  # CGE7 HCOL13 ~ *
+pair_coeff   20   50 lj/cut/coul/long     0.038611     3.278141  # CGE7 OCOL1 ~ *
+pair_coeff   20   51 lj/cut/coul/long     0.000000     0.000000  # CGE7 HCOL14 ~ *
+pair_coeff   21   21 lj/cut/coul/long     0.105000     3.693750  # CGE8 CGE8 *
+pair_coeff   21   22 lj/cut/coul/long     0.148492     3.281691  # CGE8 OGE1 *
+pair_coeff   21   23 lj/cut/coul/long     0.148492     3.281691  # CGE8 OGE2 *
+pair_coeff   21   24 lj/cut/coul/long     0.083246     3.568501  # CGE8 CGE9 *
+pair_coeff   21   25 lj/cut/coul/long     0.056125     3.015934  # CGE8 HGE7 *
+pair_coeff   21   26 lj/cut/coul/long     0.056125     3.015934  # CGE8 HGE8 *
+pair_coeff   21   27 lj/cut/coul/long     0.056125     3.015934  # CGE8 HGE9 *
+pair_coeff   21   28 lj/cut/coul/long     0.056125     3.015934  # CGE8 HGE10 *
+pair_coeff   21   29 lj/cut/coul/long     0.056125     3.015934  # CGE8 HGE11 *
+pair_coeff   21   30 lj/cut/coul/long     0.056125     3.015934  # CGE8 HGE12 *
+pair_coeff   21   31 lj/cut/coul/long     0.045384     3.438694  # CGE8 NCOL1 ~ *
+pair_coeff   21   32 lj/cut/coul/long     0.028278     3.568501  # CGE8 CCOL1 ~ *
+pair_coeff   21   33 lj/cut/coul/long     0.028278     3.568501  # CGE8 CCOL2 ~ *
+pair_coeff   21   34 lj/cut/coul/long     0.028278     3.568501  # CGE8 CCOL3 ~ *
+pair_coeff   21   35 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL1 ~ *
+pair_coeff   21   36 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL2 ~ *
+pair_coeff   21   37 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL3 ~ *
+pair_coeff   21   38 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL4 ~ *
+pair_coeff   21   39 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL5 ~ *
+pair_coeff   21   40 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL6 ~ *
+pair_coeff   21   41 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL7 ~ *
+pair_coeff   21   42 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL8 ~ *
+pair_coeff   21   43 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL9 ~ *
+pair_coeff   21   44 lj/cut/coul/long     0.028278     3.568501  # CGE8 CCOL4 ~ *
+pair_coeff   21   45 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL10 ~ *
+pair_coeff   21   46 lj/cut/coul/long     0.028278     3.568501  # CGE8 CCOL5 ~ *
+pair_coeff   21   47 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL11 ~ *
+pair_coeff   21   48 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL12 ~ *
+pair_coeff   21   49 lj/cut/coul/long     0.019065     3.015934  # CGE8 HCOL13 ~ *
+pair_coeff   21   50 lj/cut/coul/long     0.045384     3.369218  # CGE8 OCOL1 ~ *
+pair_coeff   21   51 lj/cut/coul/long     0.000000     0.000000  # CGE8 HCOL14 ~ *
+pair_coeff   22   22 lj/cut/coul/long     0.210000     2.915600  # OGE1 OGE1 *
+pair_coeff   22   23 lj/cut/coul/long     0.210000     2.915600  # OGE1 OGE2 *
+pair_coeff   22   24 lj/cut/coul/long     0.117728     3.170415  # OGE1 CGE9 *
+pair_coeff   22   25 lj/cut/coul/long     0.079373     2.679490  # OGE1 HGE7 *
+pair_coeff   22   26 lj/cut/coul/long     0.079373     2.679490  # OGE1 HGE8 *
+pair_coeff   22   27 lj/cut/coul/long     0.079373     2.679490  # OGE1 HGE9 *
+pair_coeff   22   28 lj/cut/coul/long     0.079373     2.679490  # OGE1 HGE10 *
+pair_coeff   22   29 lj/cut/coul/long     0.079373     2.679490  # OGE1 HGE11 *
+pair_coeff   22   30 lj/cut/coul/long     0.079373     2.679490  # OGE1 HGE12 *
+pair_coeff   22   31 lj/cut/coul/long     0.064183     3.055088  # OGE1 NCOL1 ~ *
+pair_coeff   22   32 lj/cut/coul/long     0.039992     3.170415  # OGE1 CCOL1 ~ *
+pair_coeff   22   33 lj/cut/coul/long     0.039992     3.170415  # OGE1 CCOL2 ~ *
+pair_coeff   22   34 lj/cut/coul/long     0.039992     3.170415  # OGE1 CCOL3 ~ *
+pair_coeff   22   35 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL1 ~ *
+pair_coeff   22   36 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL2 ~ *
+pair_coeff   22   37 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL3 ~ *
+pair_coeff   22   38 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL4 ~ *
+pair_coeff   22   39 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL5 ~ *
+pair_coeff   22   40 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL6 ~ *
+pair_coeff   22   41 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL7 ~ *
+pair_coeff   22   42 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL8 ~ *
+pair_coeff   22   43 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL9 ~ *
+pair_coeff   22   44 lj/cut/coul/long     0.039992     3.170415  # OGE1 CCOL4 ~ *
+pair_coeff   22   45 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL10 ~ *
+pair_coeff   22   46 lj/cut/coul/long     0.039992     3.170415  # OGE1 CCOL5 ~ *
+pair_coeff   22   47 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL11 ~ *
+pair_coeff   22   48 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL12 ~ *
+pair_coeff   22   49 lj/cut/coul/long     0.026963     2.679490  # OGE1 HCOL13 ~ *
+pair_coeff   22   50 lj/cut/coul/long     0.064183     3.300000  # OGE1 OCOL1 ~
+pair_coeff   22   51 lj/cut/coul/long     0.000000     0.000000  # OGE1 HCOL14 ~ *
+pair_coeff   23   23 lj/cut/coul/long     0.210000     2.915600  # OGE2 OGE2 *
+pair_coeff   23   24 lj/cut/coul/long     0.117728     3.170415  # OGE2 CGE9 *
+pair_coeff   23   25 lj/cut/coul/long     0.079373     2.679490  # OGE2 HGE7 *
+pair_coeff   23   26 lj/cut/coul/long     0.079373     2.679490  # OGE2 HGE8 *
+pair_coeff   23   27 lj/cut/coul/long     0.079373     2.679490  # OGE2 HGE9 *
+pair_coeff   23   28 lj/cut/coul/long     0.079373     2.679490  # OGE2 HGE10 *
+pair_coeff   23   29 lj/cut/coul/long     0.079373     2.679490  # OGE2 HGE11 *
+pair_coeff   23   30 lj/cut/coul/long     0.079373     2.679490  # OGE2 HGE12 *
+pair_coeff   23   31 lj/cut/coul/long     0.064183     3.055088  # OGE2 NCOL1 ~ *
+pair_coeff   23   32 lj/cut/coul/long     0.039992     3.170415  # OGE2 CCOL1 ~ *
+pair_coeff   23   33 lj/cut/coul/long     0.039992     3.170415  # OGE2 CCOL2 ~ *
+pair_coeff   23   34 lj/cut/coul/long     0.039992     3.170415  # OGE2 CCOL3 ~ *
+pair_coeff   23   35 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL1 ~ *
+pair_coeff   23   36 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL2 ~ *
+pair_coeff   23   37 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL3 ~ *
+pair_coeff   23   38 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL4 ~ *
+pair_coeff   23   39 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL5 ~ *
+pair_coeff   23   40 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL6 ~ *
+pair_coeff   23   41 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL7 ~ *
+pair_coeff   23   42 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL8 ~ *
+pair_coeff   23   43 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL9 ~ *
+pair_coeff   23   44 lj/cut/coul/long     0.039992     3.170415  # OGE2 CCOL4 ~ *
+pair_coeff   23   45 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL10 ~ *
+pair_coeff   23   46 lj/cut/coul/long     0.039992     3.170415  # OGE2 CCOL5 ~ *
+pair_coeff   23   47 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL11 ~ *
+pair_coeff   23   48 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL12 ~ *
+pair_coeff   23   49 lj/cut/coul/long     0.026963     2.679490  # OGE2 HCOL13 ~ *
+pair_coeff   23   50 lj/cut/coul/long     0.064183     3.300000  # OGE2 OCOL1 ~
+pair_coeff   23   51 lj/cut/coul/long     0.000000     0.000000  # OGE2 HCOL14 ~ *
+pair_coeff   24   24 lj/cut/coul/long     0.065999     3.447500  # CGE9 CGE9 *
+pair_coeff   24   25 lj/cut/coul/long     0.044497     2.913669  # CGE9 HGE7 *
+pair_coeff   24   26 lj/cut/coul/long     0.044497     2.913669  # CGE9 HGE8 *
+pair_coeff   24   27 lj/cut/coul/long     0.044497     2.913669  # CGE9 HGE9 *
+pair_coeff   24   28 lj/cut/coul/long     0.044497     2.913669  # CGE9 HGE10 *
+pair_coeff   24   29 lj/cut/coul/long     0.044497     2.913669  # CGE9 HGE11 *
+pair_coeff   24   30 lj/cut/coul/long     0.044497     2.913669  # CGE9 HGE12 *
+pair_coeff   24   31 lj/cut/coul/long     0.035982     3.322094  # CGE9 NCOL1 ~ *
+pair_coeff   24   32 lj/cut/coul/long     0.022419     3.447500  # CGE9 CCOL1 ~ *
+pair_coeff   24   33 lj/cut/coul/long     0.022419     3.447500  # CGE9 CCOL2 ~ *
+pair_coeff   24   34 lj/cut/coul/long     0.022419     3.447500  # CGE9 CCOL3 ~ *
+pair_coeff   24   35 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL1 ~ *
+pair_coeff   24   36 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL2 ~ *
+pair_coeff   24   37 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL3 ~ *
+pair_coeff   24   38 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL4 ~ *
+pair_coeff   24   39 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL5 ~ *
+pair_coeff   24   40 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL6 ~ *
+pair_coeff   24   41 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL7 ~ *
+pair_coeff   24   42 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL8 ~ *
+pair_coeff   24   43 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL9 ~ *
+pair_coeff   24   44 lj/cut/coul/long     0.022419     3.447500  # CGE9 CCOL4 ~ *
+pair_coeff   24   45 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL10 ~ *
+pair_coeff   24   46 lj/cut/coul/long     0.022419     3.447500  # CGE9 CCOL5 ~ *
+pair_coeff   24   47 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL11 ~ *
+pair_coeff   24   48 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL12 ~ *
+pair_coeff   24   49 lj/cut/coul/long     0.015115     2.913669  # CGE9 HCOL13 ~ *
+pair_coeff   24   50 lj/cut/coul/long     0.035982     3.254974  # CGE9 OCOL1 ~ *
+pair_coeff   24   51 lj/cut/coul/long     0.000000     0.000000  # CGE9 HCOL14 ~ *
+pair_coeff   25   25 lj/cut/coul/long     0.030000     2.462500  # HGE7 HGE7 *
+pair_coeff   25   26 lj/cut/coul/long     0.030000     2.462500  # HGE7 HGE8 *
+pair_coeff   25   27 lj/cut/coul/long     0.030000     2.462500  # HGE7 HGE9 *
+pair_coeff   25   28 lj/cut/coul/long     0.030000     2.462500  # HGE7 HGE10 *
+pair_coeff   25   29 lj/cut/coul/long     0.030000     2.462500  # HGE7 HGE11 *
+pair_coeff   25   30 lj/cut/coul/long     0.030000     2.462500  # HGE7 HGE12 *
+pair_coeff   25   31 lj/cut/coul/long     0.024259     2.807682  # HGE7 NCOL1 ~ *
+pair_coeff   25   32 lj/cut/coul/long     0.015115     2.913669  # HGE7 CCOL1 ~ *
+pair_coeff   25   33 lj/cut/coul/long     0.015115     2.913669  # HGE7 CCOL2 ~ *
+pair_coeff   25   34 lj/cut/coul/long     0.015115     2.913669  # HGE7 CCOL3 ~ *
+pair_coeff   25   35 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL1 ~ *
+pair_coeff   25   36 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL2 ~ *
+pair_coeff   25   37 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL3 ~ *
+pair_coeff   25   38 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL4 ~ *
+pair_coeff   25   39 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL5 ~ *
+pair_coeff   25   40 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL6 ~ *
+pair_coeff   25   41 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL7 ~ *
+pair_coeff   25   42 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL8 ~ *
+pair_coeff   25   43 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL9 ~ *
+pair_coeff   25   44 lj/cut/coul/long     0.015115     2.913669  # HGE7 CCOL4 ~ *
+pair_coeff   25   45 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL10 ~ *
+pair_coeff   25   46 lj/cut/coul/long     0.015115     2.913669  # HGE7 CCOL5 ~ *
+pair_coeff   25   47 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL11 ~ *
+pair_coeff   25   48 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL12 ~ *
+pair_coeff   25   49 lj/cut/coul/long     0.010191     2.462500  # HGE7 HCOL13 ~ *
+pair_coeff   25   50 lj/cut/coul/long     0.024259     2.750955  # HGE7 OCOL1 ~ *
+pair_coeff   25   51 lj/cut/coul/long     0.000000     0.000000  # HGE7 HCOL14 ~ *
+pair_coeff   26   26 lj/cut/coul/long     0.030000     2.462500  # HGE8 HGE8 *
+pair_coeff   26   27 lj/cut/coul/long     0.030000     2.462500  # HGE8 HGE9 *
+pair_coeff   26   28 lj/cut/coul/long     0.030000     2.462500  # HGE8 HGE10 *
+pair_coeff   26   29 lj/cut/coul/long     0.030000     2.462500  # HGE8 HGE11 *
+pair_coeff   26   30 lj/cut/coul/long     0.030000     2.462500  # HGE8 HGE12 *
+pair_coeff   26   31 lj/cut/coul/long     0.024259     2.807682  # HGE8 NCOL1 ~ *
+pair_coeff   26   32 lj/cut/coul/long     0.015115     2.913669  # HGE8 CCOL1 ~ *
+pair_coeff   26   33 lj/cut/coul/long     0.015115     2.913669  # HGE8 CCOL2 ~ *
+pair_coeff   26   34 lj/cut/coul/long     0.015115     2.913669  # HGE8 CCOL3 ~ *
+pair_coeff   26   35 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL1 ~ *
+pair_coeff   26   36 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL2 ~ *
+pair_coeff   26   37 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL3 ~ *
+pair_coeff   26   38 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL4 ~ *
+pair_coeff   26   39 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL5 ~ *
+pair_coeff   26   40 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL6 ~ *
+pair_coeff   26   41 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL7 ~ *
+pair_coeff   26   42 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL8 ~ *
+pair_coeff   26   43 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL9 ~ *
+pair_coeff   26   44 lj/cut/coul/long     0.015115     2.913669  # HGE8 CCOL4 ~ *
+pair_coeff   26   45 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL10 ~ *
+pair_coeff   26   46 lj/cut/coul/long     0.015115     2.913669  # HGE8 CCOL5 ~ *
+pair_coeff   26   47 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL11 ~ *
+pair_coeff   26   48 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL12 ~ *
+pair_coeff   26   49 lj/cut/coul/long     0.010191     2.462500  # HGE8 HCOL13 ~ *
+pair_coeff   26   50 lj/cut/coul/long     0.024259     2.750955  # HGE8 OCOL1 ~ *
+pair_coeff   26   51 lj/cut/coul/long     0.000000     0.000000  # HGE8 HCOL14 ~ *
+pair_coeff   27   27 lj/cut/coul/long     0.030000     2.462500  # HGE9 HGE9 *
+pair_coeff   27   28 lj/cut/coul/long     0.030000     2.462500  # HGE9 HGE10 *
+pair_coeff   27   29 lj/cut/coul/long     0.030000     2.462500  # HGE9 HGE11 *
+pair_coeff   27   30 lj/cut/coul/long     0.030000     2.462500  # HGE9 HGE12 *
+pair_coeff   27   31 lj/cut/coul/long     0.024259     2.807682  # HGE9 NCOL1 ~ *
+pair_coeff   27   32 lj/cut/coul/long     0.015115     2.913669  # HGE9 CCOL1 ~ *
+pair_coeff   27   33 lj/cut/coul/long     0.015115     2.913669  # HGE9 CCOL2 ~ *
+pair_coeff   27   34 lj/cut/coul/long     0.015115     2.913669  # HGE9 CCOL3 ~ *
+pair_coeff   27   35 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL1 ~ *
+pair_coeff   27   36 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL2 ~ *
+pair_coeff   27   37 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL3 ~ *
+pair_coeff   27   38 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL4 ~ *
+pair_coeff   27   39 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL5 ~ *
+pair_coeff   27   40 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL6 ~ *
+pair_coeff   27   41 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL7 ~ *
+pair_coeff   27   42 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL8 ~ *
+pair_coeff   27   43 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL9 ~ *
+pair_coeff   27   44 lj/cut/coul/long     0.015115     2.913669  # HGE9 CCOL4 ~ *
+pair_coeff   27   45 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL10 ~ *
+pair_coeff   27   46 lj/cut/coul/long     0.015115     2.913669  # HGE9 CCOL5 ~ *
+pair_coeff   27   47 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL11 ~ *
+pair_coeff   27   48 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL12 ~ *
+pair_coeff   27   49 lj/cut/coul/long     0.010191     2.462500  # HGE9 HCOL13 ~ *
+pair_coeff   27   50 lj/cut/coul/long     0.024259     2.750955  # HGE9 OCOL1 ~ *
+pair_coeff   27   51 lj/cut/coul/long     0.000000     0.000000  # HGE9 HCOL14 ~ *
+pair_coeff   28   28 lj/cut/coul/long     0.030000     2.462500  # HGE10 HGE10 *
+pair_coeff   28   29 lj/cut/coul/long     0.030000     2.462500  # HGE10 HGE11 *
+pair_coeff   28   30 lj/cut/coul/long     0.030000     2.462500  # HGE10 HGE12 *
+pair_coeff   28   31 lj/cut/coul/long     0.024259     2.807682  # HGE10 NCOL1 ~ *
+pair_coeff   28   32 lj/cut/coul/long     0.015115     2.913669  # HGE10 CCOL1 ~ *
+pair_coeff   28   33 lj/cut/coul/long     0.015115     2.913669  # HGE10 CCOL2 ~ *
+pair_coeff   28   34 lj/cut/coul/long     0.015115     2.913669  # HGE10 CCOL3 ~ *
+pair_coeff   28   35 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL1 ~ *
+pair_coeff   28   36 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL2 ~ *
+pair_coeff   28   37 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL3 ~ *
+pair_coeff   28   38 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL4 ~ *
+pair_coeff   28   39 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL5 ~ *
+pair_coeff   28   40 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL6 ~ *
+pair_coeff   28   41 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL7 ~ *
+pair_coeff   28   42 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL8 ~ *
+pair_coeff   28   43 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL9 ~ *
+pair_coeff   28   44 lj/cut/coul/long     0.015115     2.913669  # HGE10 CCOL4 ~ *
+pair_coeff   28   45 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL10 ~ *
+pair_coeff   28   46 lj/cut/coul/long     0.015115     2.913669  # HGE10 CCOL5 ~ *
+pair_coeff   28   47 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL11 ~ *
+pair_coeff   28   48 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL12 ~ *
+pair_coeff   28   49 lj/cut/coul/long     0.010191     2.462500  # HGE10 HCOL13 ~ *
+pair_coeff   28   50 lj/cut/coul/long     0.024259     2.750955  # HGE10 OCOL1 ~ *
+pair_coeff   28   51 lj/cut/coul/long     0.000000     0.000000  # HGE10 HCOL14 ~ *
+pair_coeff   29   29 lj/cut/coul/long     0.030000     2.462500  # HGE11 HGE11 *
+pair_coeff   29   30 lj/cut/coul/long     0.030000     2.462500  # HGE11 HGE12 *
+pair_coeff   29   31 lj/cut/coul/long     0.024259     2.807682  # HGE11 NCOL1 ~ *
+pair_coeff   29   32 lj/cut/coul/long     0.015115     2.913669  # HGE11 CCOL1 ~ *
+pair_coeff   29   33 lj/cut/coul/long     0.015115     2.913669  # HGE11 CCOL2 ~ *
+pair_coeff   29   34 lj/cut/coul/long     0.015115     2.913669  # HGE11 CCOL3 ~ *
+pair_coeff   29   35 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL1 ~ *
+pair_coeff   29   36 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL2 ~ *
+pair_coeff   29   37 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL3 ~ *
+pair_coeff   29   38 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL4 ~ *
+pair_coeff   29   39 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL5 ~ *
+pair_coeff   29   40 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL6 ~ *
+pair_coeff   29   41 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL7 ~ *
+pair_coeff   29   42 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL8 ~ *
+pair_coeff   29   43 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL9 ~ *
+pair_coeff   29   44 lj/cut/coul/long     0.015115     2.913669  # HGE11 CCOL4 ~ *
+pair_coeff   29   45 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL10 ~ *
+pair_coeff   29   46 lj/cut/coul/long     0.015115     2.913669  # HGE11 CCOL5 ~ *
+pair_coeff   29   47 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL11 ~ *
+pair_coeff   29   48 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL12 ~ *
+pair_coeff   29   49 lj/cut/coul/long     0.010191     2.462500  # HGE11 HCOL13 ~ *
+pair_coeff   29   50 lj/cut/coul/long     0.024259     2.750955  # HGE11 OCOL1 ~ *
+pair_coeff   29   51 lj/cut/coul/long     0.000000     0.000000  # HGE11 HCOL14 ~ *
+pair_coeff   30   30 lj/cut/coul/long     0.030000     2.462500  # HGE12 HGE12 *
+pair_coeff   30   31 lj/cut/coul/long     0.024259     2.807682  # HGE12 NCOL1 ~ *
+pair_coeff   30   32 lj/cut/coul/long     0.015115     2.913669  # HGE12 CCOL1 ~ *
+pair_coeff   30   33 lj/cut/coul/long     0.015115     2.913669  # HGE12 CCOL2 ~ *
+pair_coeff   30   34 lj/cut/coul/long     0.015115     2.913669  # HGE12 CCOL3 ~ *
+pair_coeff   30   35 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL1 ~ *
+pair_coeff   30   36 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL2 ~ *
+pair_coeff   30   37 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL3 ~ *
+pair_coeff   30   38 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL4 ~ *
+pair_coeff   30   39 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL5 ~ *
+pair_coeff   30   40 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL6 ~ *
+pair_coeff   30   41 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL7 ~ *
+pair_coeff   30   42 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL8 ~ *
+pair_coeff   30   43 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL9 ~ *
+pair_coeff   30   44 lj/cut/coul/long     0.015115     2.913669  # HGE12 CCOL4 ~ *
+pair_coeff   30   45 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL10 ~ *
+pair_coeff   30   46 lj/cut/coul/long     0.015115     2.913669  # HGE12 CCOL5 ~ *
+pair_coeff   30   47 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL11 ~ *
+pair_coeff   30   48 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL12 ~ *
+pair_coeff   30   49 lj/cut/coul/long     0.010191     2.462500  # HGE12 HCOL13 ~ *
+pair_coeff   30   50 lj/cut/coul/long     0.024259     2.750955  # HGE12 OCOL1 ~ *
+pair_coeff   30   51 lj/cut/coul/long     0.000000     0.000000  # HGE12 HCOL14 ~ *
+pair_coeff   31   31 lj/cut/coul/long     0.170000     3.201250  # NCOL1 NCOL1 *
+pair_coeff   31   32 lj/cut/coul/long     0.105924     3.322094  # NCOL1 CCOL1 *
+pair_coeff   31   33 lj/cut/coul/long     0.105924     3.322094  # NCOL1 CCOL2 *
+pair_coeff   31   34 lj/cut/coul/long     0.105924     3.322094  # NCOL1 CCOL3 *
+pair_coeff   31   35 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL1 *
+pair_coeff   31   36 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL2 *
+pair_coeff   31   37 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL3 *
+pair_coeff   31   38 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL4 *
+pair_coeff   31   39 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL5 *
+pair_coeff   31   40 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL6 *
+pair_coeff   31   41 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL7 *
+pair_coeff   31   42 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL8 *
+pair_coeff   31   43 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL9 *
+pair_coeff   31   44 lj/cut/coul/long     0.105924     3.322094  # NCOL1 CCOL4 *
+pair_coeff   31   45 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL10 *
+pair_coeff   31   46 lj/cut/coul/long     0.105924     3.322094  # NCOL1 CCOL5 *
+pair_coeff   31   47 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL11 *
+pair_coeff   31   48 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL12 *
+pair_coeff   31   49 lj/cut/coul/long     0.071414     2.807682  # NCOL1 HCOL13 *
+pair_coeff   31   50 lj/cut/coul/long     0.170000     3.136572  # NCOL1 OCOL1 *
+pair_coeff   31   51 lj/cut/coul/long     0.000000     0.000000  # NCOL1 HCOL14 *
+pair_coeff   32   32 lj/cut/coul/long     0.065999     3.447500  # CCOL1 CCOL1 *
+pair_coeff   32   33 lj/cut/coul/long     0.065999     3.447500  # CCOL1 CCOL2 *
+pair_coeff   32   34 lj/cut/coul/long     0.065999     3.447500  # CCOL1 CCOL3 *
+pair_coeff   32   35 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL1 *
+pair_coeff   32   36 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL2 *
+pair_coeff   32   37 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL3 *
+pair_coeff   32   38 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL4 *
+pair_coeff   32   39 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL5 *
+pair_coeff   32   40 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL6 *
+pair_coeff   32   41 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL7 *
+pair_coeff   32   42 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL8 *
+pair_coeff   32   43 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL9 *
+pair_coeff   32   44 lj/cut/coul/long     0.065999     3.447500  # CCOL1 CCOL4 *
+pair_coeff   32   45 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL10 *
+pair_coeff   32   46 lj/cut/coul/long     0.065999     3.447500  # CCOL1 CCOL5 *
+pair_coeff   32   47 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL11 *
+pair_coeff   32   48 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL12 *
+pair_coeff   32   49 lj/cut/coul/long     0.044497     2.913669  # CCOL1 HCOL13 *
+pair_coeff   32   50 lj/cut/coul/long     0.105924     3.254974  # CCOL1 OCOL1 *
+pair_coeff   32   51 lj/cut/coul/long     0.000000     0.000000  # CCOL1 HCOL14 *
+pair_coeff   33   33 lj/cut/coul/long     0.065999     3.447500  # CCOL2 CCOL2 *
+pair_coeff   33   34 lj/cut/coul/long     0.065999     3.447500  # CCOL2 CCOL3 *
+pair_coeff   33   35 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL1 *
+pair_coeff   33   36 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL2 *
+pair_coeff   33   37 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL3 *
+pair_coeff   33   38 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL4 *
+pair_coeff   33   39 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL5 *
+pair_coeff   33   40 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL6 *
+pair_coeff   33   41 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL7 *
+pair_coeff   33   42 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL8 *
+pair_coeff   33   43 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL9 *
+pair_coeff   33   44 lj/cut/coul/long     0.065999     3.447500  # CCOL2 CCOL4 *
+pair_coeff   33   45 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL10 *
+pair_coeff   33   46 lj/cut/coul/long     0.065999     3.447500  # CCOL2 CCOL5 *
+pair_coeff   33   47 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL11 *
+pair_coeff   33   48 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL12 *
+pair_coeff   33   49 lj/cut/coul/long     0.044497     2.913669  # CCOL2 HCOL13 *
+pair_coeff   33   50 lj/cut/coul/long     0.105924     3.254974  # CCOL2 OCOL1 *
+pair_coeff   33   51 lj/cut/coul/long     0.000000     0.000000  # CCOL2 HCOL14 *
+pair_coeff   34   34 lj/cut/coul/long     0.065999     3.447500  # CCOL3 CCOL3 *
+pair_coeff   34   35 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL1 *
+pair_coeff   34   36 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL2 *
+pair_coeff   34   37 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL3 *
+pair_coeff   34   38 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL4 *
+pair_coeff   34   39 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL5 *
+pair_coeff   34   40 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL6 *
+pair_coeff   34   41 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL7 *
+pair_coeff   34   42 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL8 *
+pair_coeff   34   43 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL9 *
+pair_coeff   34   44 lj/cut/coul/long     0.065999     3.447500  # CCOL3 CCOL4 *
+pair_coeff   34   45 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL10 *
+pair_coeff   34   46 lj/cut/coul/long     0.065999     3.447500  # CCOL3 CCOL5 *
+pair_coeff   34   47 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL11 *
+pair_coeff   34   48 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL12 *
+pair_coeff   34   49 lj/cut/coul/long     0.044497     2.913669  # CCOL3 HCOL13 *
+pair_coeff   34   50 lj/cut/coul/long     0.105924     3.254974  # CCOL3 OCOL1 *
+pair_coeff   34   51 lj/cut/coul/long     0.000000     0.000000  # CCOL3 HCOL14 *
+pair_coeff   35   35 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL1 *
+pair_coeff   35   36 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL2 *
+pair_coeff   35   37 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL3 *
+pair_coeff   35   38 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL4 *
+pair_coeff   35   39 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL5 *
+pair_coeff   35   40 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL6 *
+pair_coeff   35   41 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL7 *
+pair_coeff   35   42 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL8 *
+pair_coeff   35   43 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL9 *
+pair_coeff   35   44 lj/cut/coul/long     0.044497     2.913669  # HCOL1 CCOL4 *
+pair_coeff   35   45 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL10 *
+pair_coeff   35   46 lj/cut/coul/long     0.044497     2.913669  # HCOL1 CCOL5 *
+pair_coeff   35   47 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL11 *
+pair_coeff   35   48 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL12 *
+pair_coeff   35   49 lj/cut/coul/long     0.030000     2.462500  # HCOL1 HCOL13 *
+pair_coeff   35   50 lj/cut/coul/long     0.071414     2.750955  # HCOL1 OCOL1 *
+pair_coeff   35   51 lj/cut/coul/long     0.000000     0.000000  # HCOL1 HCOL14 *
+pair_coeff   36   36 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL2 *
+pair_coeff   36   37 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL3 *
+pair_coeff   36   38 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL4 *
+pair_coeff   36   39 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL5 *
+pair_coeff   36   40 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL6 *
+pair_coeff   36   41 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL7 *
+pair_coeff   36   42 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL8 *
+pair_coeff   36   43 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL9 *
+pair_coeff   36   44 lj/cut/coul/long     0.044497     2.913669  # HCOL2 CCOL4 *
+pair_coeff   36   45 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL10 *
+pair_coeff   36   46 lj/cut/coul/long     0.044497     2.913669  # HCOL2 CCOL5 *
+pair_coeff   36   47 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL11 *
+pair_coeff   36   48 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL12 *
+pair_coeff   36   49 lj/cut/coul/long     0.030000     2.462500  # HCOL2 HCOL13 *
+pair_coeff   36   50 lj/cut/coul/long     0.071414     2.750955  # HCOL2 OCOL1 *
+pair_coeff   36   51 lj/cut/coul/long     0.000000     0.000000  # HCOL2 HCOL14 *
+pair_coeff   37   37 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL3 *
+pair_coeff   37   38 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL4 *
+pair_coeff   37   39 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL5 *
+pair_coeff   37   40 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL6 *
+pair_coeff   37   41 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL7 *
+pair_coeff   37   42 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL8 *
+pair_coeff   37   43 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL9 *
+pair_coeff   37   44 lj/cut/coul/long     0.044497     2.913669  # HCOL3 CCOL4 *
+pair_coeff   37   45 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL10 *
+pair_coeff   37   46 lj/cut/coul/long     0.044497     2.913669  # HCOL3 CCOL5 *
+pair_coeff   37   47 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL11 *
+pair_coeff   37   48 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL12 *
+pair_coeff   37   49 lj/cut/coul/long     0.030000     2.462500  # HCOL3 HCOL13 *
+pair_coeff   37   50 lj/cut/coul/long     0.071414     2.750955  # HCOL3 OCOL1 *
+pair_coeff   37   51 lj/cut/coul/long     0.000000     0.000000  # HCOL3 HCOL14 *
+pair_coeff   38   38 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL4 *
+pair_coeff   38   39 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL5 *
+pair_coeff   38   40 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL6 *
+pair_coeff   38   41 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL7 *
+pair_coeff   38   42 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL8 *
+pair_coeff   38   43 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL9 *
+pair_coeff   38   44 lj/cut/coul/long     0.044497     2.913669  # HCOL4 CCOL4 *
+pair_coeff   38   45 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL10 *
+pair_coeff   38   46 lj/cut/coul/long     0.044497     2.913669  # HCOL4 CCOL5 *
+pair_coeff   38   47 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL11 *
+pair_coeff   38   48 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL12 *
+pair_coeff   38   49 lj/cut/coul/long     0.030000     2.462500  # HCOL4 HCOL13 *
+pair_coeff   38   50 lj/cut/coul/long     0.071414     2.750955  # HCOL4 OCOL1 *
+pair_coeff   38   51 lj/cut/coul/long     0.000000     0.000000  # HCOL4 HCOL14 *
+pair_coeff   39   39 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL5 *
+pair_coeff   39   40 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL6 *
+pair_coeff   39   41 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL7 *
+pair_coeff   39   42 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL8 *
+pair_coeff   39   43 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL9 *
+pair_coeff   39   44 lj/cut/coul/long     0.044497     2.913669  # HCOL5 CCOL4 *
+pair_coeff   39   45 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL10 *
+pair_coeff   39   46 lj/cut/coul/long     0.044497     2.913669  # HCOL5 CCOL5 *
+pair_coeff   39   47 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL11 *
+pair_coeff   39   48 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL12 *
+pair_coeff   39   49 lj/cut/coul/long     0.030000     2.462500  # HCOL5 HCOL13 *
+pair_coeff   39   50 lj/cut/coul/long     0.071414     2.750955  # HCOL5 OCOL1 *
+pair_coeff   39   51 lj/cut/coul/long     0.000000     0.000000  # HCOL5 HCOL14 *
+pair_coeff   40   40 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL6 *
+pair_coeff   40   41 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL7 *
+pair_coeff   40   42 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL8 *
+pair_coeff   40   43 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL9 *
+pair_coeff   40   44 lj/cut/coul/long     0.044497     2.913669  # HCOL6 CCOL4 *
+pair_coeff   40   45 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL10 *
+pair_coeff   40   46 lj/cut/coul/long     0.044497     2.913669  # HCOL6 CCOL5 *
+pair_coeff   40   47 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL11 *
+pair_coeff   40   48 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL12 *
+pair_coeff   40   49 lj/cut/coul/long     0.030000     2.462500  # HCOL6 HCOL13 *
+pair_coeff   40   50 lj/cut/coul/long     0.071414     2.750955  # HCOL6 OCOL1 *
+pair_coeff   40   51 lj/cut/coul/long     0.000000     0.000000  # HCOL6 HCOL14 *
+pair_coeff   41   41 lj/cut/coul/long     0.030000     2.462500  # HCOL7 HCOL7 *
+pair_coeff   41   42 lj/cut/coul/long     0.030000     2.462500  # HCOL7 HCOL8 *
+pair_coeff   41   43 lj/cut/coul/long     0.030000     2.462500  # HCOL7 HCOL9 *
+pair_coeff   41   44 lj/cut/coul/long     0.044497     2.913669  # HCOL7 CCOL4 *
+pair_coeff   41   45 lj/cut/coul/long     0.030000     2.462500  # HCOL7 HCOL10 *
+pair_coeff   41   46 lj/cut/coul/long     0.044497     2.913669  # HCOL7 CCOL5 *
+pair_coeff   41   47 lj/cut/coul/long     0.030000     2.462500  # HCOL7 HCOL11 *
+pair_coeff   41   48 lj/cut/coul/long     0.030000     2.462500  # HCOL7 HCOL12 *
+pair_coeff   41   49 lj/cut/coul/long     0.030000     2.462500  # HCOL7 HCOL13 *
+pair_coeff   41   50 lj/cut/coul/long     0.071414     2.750955  # HCOL7 OCOL1 *
+pair_coeff   41   51 lj/cut/coul/long     0.000000     0.000000  # HCOL7 HCOL14 *
+pair_coeff   42   42 lj/cut/coul/long     0.030000     2.462500  # HCOL8 HCOL8 *
+pair_coeff   42   43 lj/cut/coul/long     0.030000     2.462500  # HCOL8 HCOL9 *
+pair_coeff   42   44 lj/cut/coul/long     0.044497     2.913669  # HCOL8 CCOL4 *
+pair_coeff   42   45 lj/cut/coul/long     0.030000     2.462500  # HCOL8 HCOL10 *
+pair_coeff   42   46 lj/cut/coul/long     0.044497     2.913669  # HCOL8 CCOL5 *
+pair_coeff   42   47 lj/cut/coul/long     0.030000     2.462500  # HCOL8 HCOL11 *
+pair_coeff   42   48 lj/cut/coul/long     0.030000     2.462500  # HCOL8 HCOL12 *
+pair_coeff   42   49 lj/cut/coul/long     0.030000     2.462500  # HCOL8 HCOL13 *
+pair_coeff   42   50 lj/cut/coul/long     0.071414     2.750955  # HCOL8 OCOL1 *
+pair_coeff   42   51 lj/cut/coul/long     0.000000     0.000000  # HCOL8 HCOL14 *
+pair_coeff   43   43 lj/cut/coul/long     0.030000     2.462500  # HCOL9 HCOL9 *
+pair_coeff   43   44 lj/cut/coul/long     0.044497     2.913669  # HCOL9 CCOL4 *
+pair_coeff   43   45 lj/cut/coul/long     0.030000     2.462500  # HCOL9 HCOL10 *
+pair_coeff   43   46 lj/cut/coul/long     0.044497     2.913669  # HCOL9 CCOL5 *
+pair_coeff   43   47 lj/cut/coul/long     0.030000     2.462500  # HCOL9 HCOL11 *
+pair_coeff   43   48 lj/cut/coul/long     0.030000     2.462500  # HCOL9 HCOL12 *
+pair_coeff   43   49 lj/cut/coul/long     0.030000     2.462500  # HCOL9 HCOL13 *
+pair_coeff   43   50 lj/cut/coul/long     0.071414     2.750955  # HCOL9 OCOL1 *
+pair_coeff   43   51 lj/cut/coul/long     0.000000     0.000000  # HCOL9 HCOL14 *
+pair_coeff   44   44 lj/cut/coul/long     0.065999     3.447500  # CCOL4 CCOL4 *
+pair_coeff   44   45 lj/cut/coul/long     0.044497     2.913669  # CCOL4 HCOL10 *
+pair_coeff   44   46 lj/cut/coul/long     0.065999     3.447500  # CCOL4 CCOL5 *
+pair_coeff   44   47 lj/cut/coul/long     0.044497     2.913669  # CCOL4 HCOL11 *
+pair_coeff   44   48 lj/cut/coul/long     0.044497     2.913669  # CCOL4 HCOL12 *
+pair_coeff   44   49 lj/cut/coul/long     0.044497     2.913669  # CCOL4 HCOL13 *
+pair_coeff   44   50 lj/cut/coul/long     0.105924     3.254974  # CCOL4 OCOL1 *
+pair_coeff   44   51 lj/cut/coul/long     0.000000     0.000000  # CCOL4 HCOL14 *
+pair_coeff   45   45 lj/cut/coul/long     0.030000     2.462500  # HCOL10 HCOL10 *
+pair_coeff   45   46 lj/cut/coul/long     0.044497     2.913669  # HCOL10 CCOL5 *
+pair_coeff   45   47 lj/cut/coul/long     0.030000     2.462500  # HCOL10 HCOL11 *
+pair_coeff   45   48 lj/cut/coul/long     0.030000     2.462500  # HCOL10 HCOL12 *
+pair_coeff   45   49 lj/cut/coul/long     0.030000     2.462500  # HCOL10 HCOL13 *
+pair_coeff   45   50 lj/cut/coul/long     0.071414     2.750955  # HCOL10 OCOL1 *
+pair_coeff   45   51 lj/cut/coul/long     0.000000     0.000000  # HCOL10 HCOL14 *
+pair_coeff   46   46 lj/cut/coul/long     0.065999     3.447500  # CCOL5 CCOL5 *
+pair_coeff   46   47 lj/cut/coul/long     0.044497     2.913669  # CCOL5 HCOL11 *
+pair_coeff   46   48 lj/cut/coul/long     0.044497     2.913669  # CCOL5 HCOL12 *
+pair_coeff   46   49 lj/cut/coul/long     0.044497     2.913669  # CCOL5 HCOL13 *
+pair_coeff   46   50 lj/cut/coul/long     0.105924     3.254974  # CCOL5 OCOL1 *
+pair_coeff   46   51 lj/cut/coul/long     0.000000     0.000000  # CCOL5 HCOL14 *
+pair_coeff   47   47 lj/cut/coul/long     0.030000     2.462500  # HCOL11 HCOL11 *
+pair_coeff   47   48 lj/cut/coul/long     0.030000     2.462500  # HCOL11 HCOL12 *
+pair_coeff   47   49 lj/cut/coul/long     0.030000     2.462500  # HCOL11 HCOL13 *
+pair_coeff   47   50 lj/cut/coul/long     0.071414     2.750955  # HCOL11 OCOL1 *
+pair_coeff   47   51 lj/cut/coul/long     0.000000     0.000000  # HCOL11 HCOL14 *
+pair_coeff   48   48 lj/cut/coul/long     0.030000     2.462500  # HCOL12 HCOL12 *
+pair_coeff   48   49 lj/cut/coul/long     0.030000     2.462500  # HCOL12 HCOL13 *
+pair_coeff   48   50 lj/cut/coul/long     0.071414     2.750955  # HCOL12 OCOL1 *
+pair_coeff   48   51 lj/cut/coul/long     0.000000     0.000000  # HCOL12 HCOL14 *
+pair_coeff   49   49 lj/cut/coul/long     0.030000     2.462500  # HCOL13 HCOL13 *
+pair_coeff   49   50 lj/cut/coul/long     0.071414     2.750955  # HCOL13 OCOL1 *
+pair_coeff   49   51 lj/cut/coul/long     0.000000     0.000000  # HCOL13 HCOL14 *
+pair_coeff   50   50 lj/cut/coul/long     0.170000     3.073200  # OCOL1 OCOL1 *
+pair_coeff   50   51 lj/cut/coul/long     0.000000     0.000000  # OCOL1 HCOL14 *
+pair_coeff   51   51 lj/cut/coul/long     0.000000     0.000000  # HCOL14 HCOL14 *
